@@ -1,3 +1,26 @@
+Package: 0hex01-firewall
+Version: 1.0.0
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@0hex01.com>
+Installed-Size: 77
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libgtk-3-0t64 (>= 3.16.2), libnetfilter-queue1 (>= 1.0.0), libstdc++6 (>= 5.2), libgtk-3-0, libnfnetlink0, iptables
+Filename: dists/stable/main/binary-amd64/0hex01-firewall_1.0.0_amd64.deb
+Size: 24160
+MD5sum: ad770e1dadb9d02fc0fc9a77757ad566
+SHA1: 52f652703b08bdfb38bc38c79568ef25ba0632bf
+SHA256: f90b3108508e31fbf27debc6f15f57a46c14d3d4d44932f6c4622409fd086667
+Section: utils
+Priority: optional
+Homepage: https://0hex01.com
+Description: Firewall. Created by 0hex01
+ Interactive firewall application with NFQUEUE packet interception.
+ Features:
+  - Real-time network traffic monitoring
+  - Program-level allow/deny decisions
+  - Always-on-top connection popups
+  - Profile management
+  - VPN-compatible
+
 Package: conky-fix-kodachi
 Version: 1.0.1
 Architecture: all
