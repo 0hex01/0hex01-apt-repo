@@ -2,30 +2,42 @@
 Hash: SHA512
 
 Origin: Personal Repository
-Label: Personal Packages
+Label: Michael's Personal Packages
 Suite: stable
 Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Sat, 10 Oct 2026 01:43:25 +0000
+Date: Fri, 23 Oct 2026 01:42:42 +0000
 MD5Sum:
- b0a64451424753d87bbdbc689ff46324 7002 main/binary-amd64/Packages
- ef3d4899436317bdba2c69bbd9616aea 2662 main/binary-amd64/Packages.gz
+ 6ffb8324b28b7445dae15e9dcdf94cd3 207 Release
+SHA1:
+ b0dffb9b66483cad4b68fb3c320615768fecc893 207 Release
 SHA256:
- f1be8615e07bb8cda66ae9de94f557f4c589dd80ecbdf4afeb8b368e9cf63d0e 7002 main/binary-amd64/Packages
- 0c99c66802396598e10d98f607642d7cb109b96c880364180ecb04c57c4aaa31 2662 main/binary-amd64/Packages.gz
+ 8b41e829d628b569419bc8e1e6d1f304900bf32b3d375cb67cf46a64ad70cba1 207 Release
+MD5Sum:
+ 121276502b2c0e97716ef20ea0c6498e 3081 main/binary-amd64/Packages.gz
+SHA1:
+ fc6f2eaec9ba89585f3d33cec3e894680e3a5aa9 3081 main/binary-amd64/Packages.gz
+SHA256:
+ f26462f929dda6820a5d82b3ba9a8fdea60e238ab19007222cc5e60e14c92209 3081 main/binary-amd64/Packages.gz
+MD5Sum:
+ 27c7b90ba01c48b831c44113d5fda2c4 7899 main/binary-amd64/Packages
+SHA1:
+ 38a8f0304c4b91a7a35773af207cf614a9ba8897 7899 main/binary-amd64/Packages
+SHA256:
+ 5f3ae1fcedbb4623d84dba06a6cd0b4aebfcc2b9607d108cef4b00310caf5056 7899 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmrJmD0ACgkQYZsIBm5H
-LRnSCgv/dZ6ZjaWWMq+oi/2hOJCXGwGCgrlrbOcaM8WLQFEDksHPX6ztMyAB3hJV
-ndD+grIdPI/P4Qo3tupVpcI2WC3RtiHVQfKqf0x3L0Hzt9KinSJaz9u4WmzmQJPd
-5EkvTK+yz8Q5OmYFrmSSEuMUp6Ehss+WojIzCByR3aEIZPzqprPk3aRHndXFj1jt
-BfwYBiPlwFTR0XxLeh0gexpIAHQ0ZTtHgyEnx4Odywr4QXzcRCw4k0Cbc2O/kpJX
-ecaY0zO6U4SxHo4MX1r+zRq1zeRf+NxzWhqd5xtjXUYENSQd7GIdqWYD0q0QI5y+
-jhCgaLiuiLWHB3hkXfQaiC0QNDidsQYFiQRo9WMQY2bReoQL19o22X+mP7GKfO4E
-CKlQJUnpEOcnXaNTxyF+wFiSJ0VS9UyUrCKOJEhchlgB0++lHvYAbWVw7z+4EODH
-7/TnHbpTbeb3SJ2B4nqXtzk8xDs7WPoneWCXTuYaie4ynRJczFhOezenvsxvjkI4
-ZrQ0QcSi
-=j8z7
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmrau5IACgkQYZsIBm5H
+LRlIOQv9HL8H8slZ0LGI6QAyMLcQ3gqNws5X8uLIbVVEa1nOVzGCOU0EIalGl6Ct
+q/Z3258cSnug1DCUMv8lleU6SRU/JFT4RUELWTFPHF8YBh6M8YCN6k71c7GGaG/x
+4tIF9FVSk5wW+xeLWDg8+1+Irxzs/wYz9YVhq8f+v+CaGxXxfqHQxvazsTpXkmw+
+zFM0+WRTw3Y+buhcMXCFPyFkeAxXKRfHUX32xKu3HIGPf7IGtyAtB0P7V+Mg7tq5
+9GAVbdQ2RymMN+zr0VxL+mHRpcZr/qbkBGH7mmdmZmo7MEwnDBqO961xEbpWjZh8
+rh0lUwFRU95C6UWolZbgpv/9sKd4SBXe0iAngZ0K9lacJxT8U+Bv2w1Dx3+TkpQB
+GnapOQBVo6xJgs7UcRqWy5Kg+x4F6WnELRBO9Tq3tJC8Az346GpSszy3eyvogx5G
+E7YbodN7m70h9Ns2Te0BDzUU6plZWMYdcTYni0DM5ytfvioCMsKzuZ57g4/+xJ/r
+4a528Lxy
+=5qtW
 -----END PGP SIGNATURE-----
