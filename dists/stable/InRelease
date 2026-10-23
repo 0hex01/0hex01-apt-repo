@@ -2,42 +2,30 @@
 Hash: SHA512
 
 Origin: Personal Repository
-Label: Michael's Personal Packages
+Label: Personal Packages
 Suite: stable
 Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Fri, 23 Oct 2026 01:45:18 +0000
-MD5Sum:
- f4957b6941ba42611fd0e532231283fa 207 Release
-SHA1:
- 9399be91bfbb60db3f4bb721c3478e3bdf0ab512 207 Release
-SHA256:
- fb14e6320c32b998b46075046a027ae850e1f10d034ac2c39b3b5c6448c1a79c 207 Release
-MD5Sum:
- 70be0adb4ddc30686ecdf15bb658033d 3081 main/binary-amd64/Packages.gz
-SHA1:
- 57d0d5e9b5e74c4eccfe9ae3cdf052a5082ee258 3081 main/binary-amd64/Packages.gz
-SHA256:
- dda7ca8b10f5510afb2808e89e3b14eead782edb65e3d29adc9ac1ad6b819aeb 3081 main/binary-amd64/Packages.gz
+Date: Fri, 23 Oct 2026 01:45:55 +0000
 MD5Sum:
  27c7b90ba01c48b831c44113d5fda2c4 7899 main/binary-amd64/Packages
-SHA1:
- 38a8f0304c4b91a7a35773af207cf614a9ba8897 7899 main/binary-amd64/Packages
+ 0d5b1440a3487a984257544c6e68d067 3081 main/binary-amd64/Packages.gz
 SHA256:
  5f3ae1fcedbb4623d84dba06a6cd0b4aebfcc2b9607d108cef4b00310caf5056 7899 main/binary-amd64/Packages
+ 471e752d77952d0cb623af2119e104500d39db4d97c4a24f1cc78f391a4b5440 3081 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmravC4ACgkQYZsIBm5H
-LRlh7wwAuE8pnZ6iTRaJQkrhq0KB4liW/J8zFUc2G7aCV7XWBePEpb+rmuWBzZNr
-Vh2NusT92r6jIrfl5pnbGhzQm5xX5MBQSavZf+WRBBsYjwrk65dKy67Op4QnIzC9
-gp+gOBKthEXMPpfQbnvBTGxKhVkCd4jaoJkxd7HtXdRjnctVMmy2lMJVs1Vla5D9
-V1A3cuDe97FNB4ukt/G76JiAQAI6a/qO9ZR7CMgVSkc+RyNsFCEpsRLWw16DOcU9
-WUoCd0OARpYc104LLb4bG1Vm4o0QEu27Nx2ENDk+uj/3q/5yL+RKdZQPp/EGGP/9
-c/bba0Ifwpew1scEgip0Wdtcpc8ktLZkob59if8S+9EPEWFtJjETGlemRUy/DuXL
-dmxA0tmcKm4JsYSzk/2+xw55j0m+DFcn27Qek3idvxZOgVWBDZPUnulfS1HeZQ/K
-NsZJK4W8NljI0DltSq9FBrxplq6Gk1SDNwedTJBeA6Cxnx7AhwLSMqVfTamSSMIp
-jEdyLPR9
-=Hk3o
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmravFMACgkQYZsIBm5H
+LRlRdQv/W1xNd9NM5ULb/Ngys1cNHvCanV9DYRx9S6TOglO/UWUndEloV7etsz8q
+AurBPWv8jJWC5j9YeJhEuRCVxg3ZegABkKQRbQP9X/Ijp15QH1nSYoUbYrYtu+nt
+rFZfxsTBu2XpTVHXXpTcem/kneLk6sSC3HSD3DzGWp5arJG7u7tGxzkfCvJKiGQT
+hGCdsVJwWddqWxdKhCqyo4pLUDMHq2/4R8Q4uRs4u6p+2ufJ51o3LVc4hLgmLm1V
+ebnBh8z+Bm0lZA+gD9k0UDJBb8HTZ8E2ZtliutSalDcloxaocoqwZs5JlYv2OpEz
+/GhNRNaBel53twYDJ75Cwbc7km6DO8w9jV3XSvDyP/I5klLMvhO928d7Pe4XQIXy
+pPdCQ5LSRvdx9g1VyHfXWscYUU6b4LVBOMgqRQyDxYXeVvxTadrAylq9wzxBxzd6
+R3sk4Eo0TzOwyoqaQ0EFrZwxBwnRSEgFwVMQmxw2hQmgv9+7EndMwQ7qDXKL6rmq
+TeNMiPBy
+=4hxk
 -----END PGP SIGNATURE-----
