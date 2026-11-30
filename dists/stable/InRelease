@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Mon, 30 Nov 2026 11:19:38 +0000
+Date: Mon, 30 Nov 2026 11:21:40 +0000
 MD5Sum:
- ae404ef484d028e234caccb107df6bd5 3337 main/binary-amd64/Packages.gz
- 460c52e624dfd6540c62005d17d0f6cc 8627 main/binary-amd64/Packages
+ 3fb6c47bd10d1ab744e267e9a6b2deaa 3544 main/binary-amd64/Packages.gz
+ 73a74e5db37ef10d297e3c55c15e48bb 9282 main/binary-amd64/Packages
 SHA256:
- 9ef4dce9c859998a61665e7a36f0222876074e4fb545582e2d46bf27a66b0cf4 3337 main/binary-amd64/Packages.gz
- fae88fbacd02c148a3173e80882f9d4605c44f72434e33dc44759ced10b2d8c6 8627 main/binary-amd64/Packages
+ 35c3835fb2e13cfd5dbf0160e0367b73df2c403cd16773082f7b9cf4efe2c7e9 3544 main/binary-amd64/Packages.gz
+ 492b1a8bea57bded36cb8a3b2a42a7a8e1174a18315a96bb0f2ae7bfb63e1cd1 9282 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsNW8oACgkQYZsIBm5H
-LRlk6Qv+KzKdnG1XY08PtTpHwFVbEE+Dh0N6GqNWcgCUFyVl4w78mnSJSgadGoz3
-DZDGFNDWyBXRptyeummy+9fEK1tuht2aQFRAxRNBv5gFwhTcaVQPs1dPX/+ItKgX
-W4sK0Osufu9JZeyde33dF9fV+Yd1QrddfjYjP0mihnjVMyOB5fnuzC0wZd5ghzTI
-HvIcH1R9B9kHnQ/8trk0rQ6F5weDQG6BRFdgMcb6vZUjUYqBe5MkeGyAyfrI+t/4
-4P6wr2EfDg6A49c6J41GbPvme0IQOEERDec1kdkDIx75JvkFaQLkcdEOAkAzal6T
-ieRUt8AraTElVhLXzoyy0om2qb/7Fkjffaq3tAcK7xVPT8vTW6GHozvYDQHrqTlb
-A+/pndvBmZ/ENfLaX0g8N2Hu5WznRqI5YiJh+WtmB2DTxxOQefE1oGuq5RNlW08G
-JeJO0y1CsXLP+HzPwhaM3buIPdggxPP34XdNPLyPXO8eYmz41KVXePPDvbR3rJar
-IKNeP1l3
-=9YCv
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsNXEQACgkQYZsIBm5H
+LRk7Xwv+Pe2sCXT26aFZy/xW4BB4YkJn4/jvG0CwUJymoyn6Zzz5HQmGzGx6FYBD
+3oqCiB2WUjK7wfPlcY8jwR7JJjNbZfBKCQrV80ZoVWpkh8TfLJy+q/vLolDXp4Qc
+lHlBK7iVYTds0MDHnNC4/QNpuxuoOe7iaTBnM65YvjL+nSBeNp2qHNIpdfLECs1u
+TRVlhFi6UZNuh4yHTO4LI1mOx+BnLZFLir1WPtTkBPbN2NjcnIUqsx1Tj0Yx3Ty7
+xsQkmhsJ8rcbEmjG6SVNDKquF1vuHgyqk3anvwOAtBaztm3P14UJ35n5IWpgP/45
+yZy/3k/76JBfSG4puVvpxSq3M44gp8W9oXPVWGZXSc/yi24ZARUO8Yn4bqGmESp2
+wrc/T5VIr+QioeIl5GYGI5rZm3fcrjsuakjlIroDqJWfYNcVOUFqu/5zgfH/b1/X
+8VhgHwyRGTLXOfXBkEZzdRqkcag+ROQIqB7q34jPdQDaWAl3Soi+BhikEBvP6iBO
+XNwjPgoW
+=QXiO
 -----END PGP SIGNATURE-----
