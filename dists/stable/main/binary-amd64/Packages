@@ -198,18 +198,20 @@ Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
 Package: vpn-manager
-Version: 1.0.1
+Version: 1.0.1-1
 Architecture: amd64
 Maintainer: 0hex01 <anatomyangel9432@proton.me>
-Depends: openvpn, wireguard-tools, libgtk-3-0, openresolv | resolvconf, pkexec
-Filename: dists/stable/main/binary-amd64/vpn-manager_1.0.1_amd64.deb
-Size: 97888
-MD5sum: b65e29f21be61ee7a25a20145562075e
-SHA1: e6a84834004b047989c2727507d4453fa9ae5c10
-SHA256: 91ae400f90820de50a29bc74d2c437a9c67e6cb46b227c19267e6f672a07a7d3
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libgtk-3-0t64 (>= 3.9.12), libssl3t64 (>= 3.0.0), libstdc++6 (>= 11), openvpn, wireguard-tools, openresolv | resolvconf, pkexec, procps, iproute2
+Filename: dists/stable/main/binary-amd64/vpn-manager_1.0.1-1_amd64.deb
+Size: 94208
+MD5sum: eb2024efa24dd398f4e4a3dbb036ec19
+SHA1: 0b15b049e3edf77fa7130450b8d322270722b463
+SHA256: b1b0f371b3775f820f7cfdeb055116bc3f9e37290d8fba3fa2ee755aa892f322
 Section: net
 Priority: optional
-Description: Openvpn and Wireguard vpn manager. Must have Openvpn credentials and your own wireguard .conf files for full functionality. Use ? button for wireguard information. Created by 0hex01.
+Description: OpenVPN and WireGuard connection manager
+ GTK interface for connecting with bundled ProtonVPN OpenVPN profiles
+ or user-supplied WireGuard configurations. Created by 0hex01.
 
 Package: vpnman
 Version: 1.0.1
