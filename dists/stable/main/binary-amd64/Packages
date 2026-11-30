@@ -153,6 +153,22 @@ Section: utils
 Priority: optional
 Description: Sandbox enviroment for Debian. Created by 0hex01
 
+Package: screen-timeout
+Version: 1.0.0
+Architecture: all
+Maintainer: 0hex01 <inbox@primarymail.org>
+Depends: x11-xserver-utils
+Filename: dists/stable/main/binary-amd64/screen-timeout_1.0.0_all.deb
+Size: 1072
+MD5sum: 25aa5bfe5645d0b6421a7d362e636198
+SHA1: eff648f47ee79b0b313d09bbd518d8149d3b19d8
+SHA256: b6e29eef50a3289ebb247ae74e044aab1001612393d26555219f438d402718a2
+Section: x11
+Priority: optional
+Description: Control screen blanking and DPMS for an X11 session
+ Run screen-on to disable screen blanking and display power saving.
+ Run screen-off to re-enable them.
+
 Package: shorts
 Version: 1.0.1
 Architecture: amd64
