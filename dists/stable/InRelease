@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Tue, 01 Dec 2026 02:36:04 +0000
+Date: Tue, 01 Dec 2026 07:07:26 +0000
 MD5Sum:
- 3c569dd3a429281548d8661eb121f017 3342 main/binary-amd64/Packages.gz
- 5e390149ad42b1331d969a4231194a73 8623 main/binary-amd64/Packages
+ 45d0adab64766077039d0b10bc7d3725 3171 main/binary-amd64/Packages.gz
+ af963e4c63c05699ffe6ab14f2bea026 8148 main/binary-amd64/Packages
 SHA256:
- 51dad6666c379f0276a82215637cf33d63d328cd0e6437814e6e07c4fbd8e8cd 3342 main/binary-amd64/Packages.gz
- ba35d26215d2794590c2a28c706763b5c8acc2447dd7f529f1dcce0a9fb9554a 8623 main/binary-amd64/Packages
+ cbed31eda7819a5cf9690dcdafcd43557fc068a82e3dfe28ac4640254867bb90 3171 main/binary-amd64/Packages.gz
+ 62c87995803585d9169065190892bf6ba616a6d070b02e6a4bb412c4b3dec752 8148 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsOMpQACgkQYZsIBm5H
-LRl9pwv+KfjL+hHSJw0O4wSi7ieUjfhmFsMXGv73vKG5ooHxF6Ejv/SAIw3yERr8
-ztqfROuqOUSeXOJgwsqc3BAN7PvKdyIxpbiNoANgv9b1V3CCSGOsjdvlHhdEgaJg
-wldvVZPJvYq5JeV4CvXqZcYBdUkP3YodA+mKQdb8kULvuNjaF2JOENEp3RiPfeeR
-bcCSsPhcl9pR1pqQOqa1ygZHqKQL5JUuWfDkp2/ta/tHFsQA9cliocmDufGwBGhs
-14B3N1yysRa59Eo5tdOSwdltxheJnKePZlFoyIw/bifcePPBnJq5ySSpHbr86njn
-IdJ1/gw29fd3NYZF8Rr4PC572gFCUI8EKqooNLBFHI4AB4YY5kty2lNjI0Aom61G
-1f12U618lCqMdYHruZjXCxNU2Vyy5rEjtxt/+yDGUvKEh4pT4AKSln6zedMPDfE7
-ukAB1lbD/heInRtybDaldscgWrav6oOh1RYm03cocs4X2EGLBLzB5rMHnYVwA9Bj
-YIcHafOp
-=Li22
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsOci4ACgkQYZsIBm5H
+LRlQqgv+OGTIr3mRlh5GNr/qVAdIMBCd7W7E9sSKZ5Kb81CL9aEWzLDWdgUp96S2
+aOuCjgcxal/s4YheqTlot6CYRyraW/C4Cm9aF5RVcpDhpTgec/rDJkRRA9PXt7l1
+nByTkeOQeYa4Mm8X3sbECppr+VogiBed+sk92xUvb8zQspqSwyuPwsgErpsJv2kB
+RcW6kCfu5PYgIqJykTg5FeuQSeV8sXCcucyBR+a+s6wTFpTK7m9iDw8nq/iZRSqC
+ltk/dv76v4QfpDxVQBJkqq8bchrOGbYeuZ+k+A+35WmHfJEQIqo14dV1hYrnJWxc
+AiPUT0UNe6j8n5gSfZwq8/shfuHVzqd64RznCowW/rsY4vjTXvY7pWry+eLQdxXs
+LwQDQg0Yi/gz66EkyBDoUBQpv6IPa6RGLv8uCzIVad3eQGh2dR/yCohdppN+q766
+9bLr1mEChCE/KaWeOmiQTjW3OErdeTL7Yv78iMaZavRC+QkaPC9LbSSjcw6JCHEn
+lM3qJYY2
+=YVI5
 -----END PGP SIGNATURE-----
