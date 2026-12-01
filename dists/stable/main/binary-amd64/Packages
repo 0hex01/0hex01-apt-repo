@@ -200,15 +200,15 @@ Description: Debian shortcut manager. Created by 0hex01.
  Debian shortcut manager for creating and deleting command shortcuts
 
 Package: terminal9
-Version: 2.1
+Version: 2.2
 Architecture: amd64
 Maintainer: 0hex01
 Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0
-Filename: dists/stable/main/binary-amd64/terminal9_2.1_amd64.deb
-Size: 441308
-MD5sum: a818f203c684ec00c3f640273eb0ed9e
-SHA1: da15df0d1918d6c6f84916c76e486c345c9d637a
-SHA256: 778daf5d3f5e74a4014455b0aa7b1eddecadc05cada4e989bab3e804012a6e0b
+Filename: dists/stable/main/binary-amd64/terminal9_2.2_amd64.deb
+Size: 441972
+MD5sum: cee4700e4d6e6ac6bb7cac5d8080c2a3
+SHA1: 224661c8c4dc94d155f4140b950a531737d1d7a2
+SHA256: 47727ce8aad430de90f7b892e159464fd8996c2d00385f2c229bb6324cd1f5f4
 Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
