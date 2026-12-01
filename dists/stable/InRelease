@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Tue, 01 Dec 2026 12:47:28 +0000
+Date: Tue, 01 Dec 2026 12:47:51 +0000
 MD5Sum:
- 796ea4e0edc5ca43cf15478e5f498e11 3171 main/binary-amd64/Packages.gz
- af963e4c63c05699ffe6ab14f2bea026 8148 main/binary-amd64/Packages
+ 908573ffff15cabf9c985d39d721b5b2 3356 main/binary-amd64/Packages.gz
+ ecc41ccba8f778c778154ba8fba880c9 8653 main/binary-amd64/Packages
 SHA256:
- 7337a67d52ed3c3473cf38c75a6b036acd47becd76edf34f66c88e9e28da1ae6 3171 main/binary-amd64/Packages.gz
- 62c87995803585d9169065190892bf6ba616a6d070b02e6a4bb412c4b3dec752 8148 main/binary-amd64/Packages
+ 145397c2378ffa3508b5b65e41ce6a59da88ac18014475557c07618b314ee857 3356 main/binary-amd64/Packages.gz
+ 29a161309c894cd33efc691be504c5263267dea88cad52ac977ee8507d2590d8 8653 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsOweAACgkQYZsIBm5H
-LRkYmQv9Evd3mj+m+aMJASAYCi0g7faitaG0OoJdH63ong51CLUXjT/6rBU4v9Y+
-iYLfpoizA0573/y4uDDdZ3omDuFCM2E83EkdJRlWminGEBGIhaGmbuErCU8BZ1+E
-tzKXVdPDFRDmY8L363+onksadsAiMj89EsRkefYj9y8CRRFxpb59yXrQo1JKBHMN
-1+4eI9olLuV8lEBBIAlbg+vlz58swf8iSOl0tPH6rK+FUT3USFQ8rOqucXjJO76B
-spyMep5RL8122V2EAYCw36RZgdKd3FqrFTi3w2g9j/b7/gea7osH+9gat0NWEIE6
-pfGry7p7s2fheD0Wv5AP/ijy6TeKJma0Ksl6veJVrM9oJEYPfmrNp9bIepfeKn2a
-5dWUKYtg7F4gP5YzLtfeZwALEXb2zihfwC4g7rORbapp3JajzF9HZstly0Bm2H84
-zLw2bSd/16c67SNeD1x3QYevyqDcwNZ0zwB+13vt3Wy2aQ15N5ti2hMAoIuARkBY
-ubjf+cIv
-=mIVr
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsOwfgACgkQYZsIBm5H
+LRmKeQv/SBpU0VYcy0FchWjeZT+JxDDTDnlfar7FoxR2+I5MtK0+Dmr28B15lOWT
+Fr8ASTopoQLdaeCYpJRHLkch65nwXy9r+n8GnBkUTmE+bL2TxFeWfxYc8MK4maLt
+zJGQc0iL84tOlCW5u/B3PmC3FN44I1x4vaWvQxGHo/Rx2/WwXcry/0mSXlm5H3ql
+31+3GfOTYrnGVm8TZc/cVu7rSkQq8oOfiBEpod8L9M7ZdF6f+vfSvO6hGTkso0sE
+uRDVdzENjbqG7r18HNF8lJJCraX8e7BYHZ0n1dZt36XmqofxrnbhPJ9F4nRbsIQz
+srLng/YCxmaUdK19Luf5rGXHuQEpfB5KsbRT12AXPu6AO2e/FZFr40N7L6HMuiiN
+Oh0J/S/TlvV28C2sMlr8ZrXFJOJzXgu9P6QtJwh96ZM83ExGdj2Y601ESQLhGmVZ
+8U5XakRsnGu6Sf0VxshYDaEUGxGDg+M1exWQIW5n68tV5YDWAHPTGwVVV35+xMR8
+/uxc61y9
+=Kvtm
 -----END PGP SIGNATURE-----
