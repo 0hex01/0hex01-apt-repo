@@ -199,20 +199,6 @@ Priority: optional
 Description: Debian shortcut manager. Created by 0hex01.
  Debian shortcut manager for creating and deleting command shortcuts
 
-Package: terminal9
-Version: 2.3
-Architecture: amd64
-Maintainer: 0hex01
-Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libgnutls30t64 | libgnutls30
-Filename: dists/stable/main/binary-amd64/terminal9_2.3_amd64.deb
-Size: 511856
-MD5sum: c254ed8b71a78d35b5b2277af32dbcc8
-SHA1: 6621e96ffbdd1948e1f1cbb5b7a3a409445e1e3a
-SHA256: c634376d615b43f6e32a7919a9b3eebf71921c53396bf449c24486e58ef1dcb6
-Section: x11
-Priority: optional
-Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
-
 Package: vpnman
 Version: 1.0.1
 Architecture: all
