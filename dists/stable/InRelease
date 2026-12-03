@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Thu, 03 Dec 2026 05:55:13 +0000
+Date: Thu, 03 Dec 2026 10:47:30 +0000
 MD5Sum:
- 471eb325abda04f1ac80117a3f758b67 3413 main/binary-amd64/Packages.gz
- 428a5bdaacf507750f68a07395d1226c 8789 main/binary-amd64/Packages
+ 236113b1bac9bed4535de4e0c1d45dd3 3171 main/binary-amd64/Packages.gz
+ af963e4c63c05699ffe6ab14f2bea026 8148 main/binary-amd64/Packages
 SHA256:
- 834dcc4111457d16cb6f51cad1cddca9b46d98317417636cd256dd5116e1da86 3413 main/binary-amd64/Packages.gz
- 24d85e78c84d3aefb2cc00180325f8d7eb31fb82a5dd7c00504f9b39a65867a6 8789 main/binary-amd64/Packages
+ 4b37e36de74629740a4742719cd3ffe423d8a45a0cf5840a2e90daf03a3570c7 3171 main/binary-amd64/Packages.gz
+ 62c87995803585d9169065190892bf6ba616a6d070b02e6a4bb412c4b3dec752 8148 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsRBEEACgkQYZsIBm5H
-LRlVDwv8C3bNGVWbSiRus/wGikRuZ7ggaGPfHqZNvutKKHGLmTRFWlHudqQ4TpQU
-C0VJz+BDZhekV9353MWm7nJxGaH0Ka+mfXoZcYDKsBZPgiCCLTdAR1Q6fi8+2KkI
-vv1SD8ZL1kQcmpOvBcN31N7zlake6cWhhrJlxNE4V1RfIxADGB/jdbDey8br3TQ8
-9zD0SxSg92oXf05rav602XsqbwWwhHSRqBrp0q5uPhs57lI/H/nQVN4XPr6GqLtV
-mdrElVnobOr5asmfkcFpDZu3wvGwa18AXWc4zbi7wnq903ekrJFAgrQMnjGS5JAC
-UZ19dlsZGD67GTWmANIgsS9UhKyMyRxeSaISbxXSEWGYNdmDTuIZxvERoh/7JhUF
-C8bhdku6NSvd3mnZijbAUu2DWnVXi8+7Zbuj0iJXtbZbtcQkgCZleXYB/w8zcM1o
-V7fBgNcSo7guObyUFIIwxLATVGRmChrDPy0wU0NzaN9IVg5QR+Os6HryoTPX+2/O
-Z33zuefl
-=yaEh
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsRSMIACgkQYZsIBm5H
+LRnamgwAsW8o4w3pPj5T+WC1kOUJ4Dyd9b1KtaoKZQTDaNtqBTRP6Vu2VXFkGdus
+QtjWqtPCoOSXWgxt+v6jkMXItybrA8bNSZEBFii6UE0Zbj42bMkzOKBFVvUOQlcu
+jM3WcrpFqJ/slFJ7jIAcgdJTu+RUZp27uw/ZmPd8ajIl7VhHCWskwk/6osFWG5aZ
+gPp2DtJTdIcZ/0luHYGgZgXHaWamvHkD/MHmpeKQ0MmDyWfTNCMe/XSdYZDgDHPR
+KmnQS9jTHvdC05EE2MhuyAtm436wCFQRROiD6puED1nEyhoyU2TwqHTCfTYvVAKX
+n1CJlZLeq7qhwUJHT2IsncOpPMfF0Zg21BVPOci3Ho5M1WvXWW7WI07vT6THE6fQ
+XqT9RzOyhOvB9nCJj48d0CzqqKtoaMIfm4C7/hSJVBx+1bf0qL/T45pHKWscrFHR
+CLyNHGpfGSszwcuVG73f8nh6lfdnFz6f8ayF97YmzVTAxux1hqtCfigcCcqXg3qk
+a796RYy6
+=csx+
 -----END PGP SIGNATURE-----
