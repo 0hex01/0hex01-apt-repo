@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://0hex01.github.io/0hex01-apt-repo/sitemap.xml
