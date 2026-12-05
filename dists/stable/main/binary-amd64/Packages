@@ -169,6 +169,21 @@ Section: utils
 Priority: optional
 Description: Sandbox enviroment for Debian. Created by 0hex01
 
+Package: screen-share
+Version: 1.0.0
+Architecture: amd64
+Maintainer: Screen Share
+Installed-Size: 160
+Depends: python3, ffmpeg, curl, iproute2, qtbase5-dev, libqt5widgets5, libqt5network5, libqt5concurrent5
+Filename: dists/stable/main/binary-amd64/screen-share-1.0.0-Linux.deb
+Size: 55558
+MD5sum: 97557409b211994e5f1b45bb1b783fea
+SHA1: 1e937608b05dc510c7483bc51a6314685d81ed0c
+SHA256: 4b357c42953ed3de7c56aef1c9c4e09a9e35873878373197367ef493d4548c5f
+Section: utils
+Priority: optional
+Description: LAN screen sharing and Google Cast sender
+
 Package: screen-timeout
 Version: 1.0.1
 Architecture: all
