@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Mon, 07 Dec 2026 08:42:42 +0000
+Date: Mon, 07 Dec 2026 08:43:06 +0000
 MD5Sum:
- 16f9ac70020e87739f076d9fb5b38771 3374 main/binary-amd64/Packages.gz
- 190d9760c3c785933e81c7ecbeec857e 8688 main/binary-amd64/Packages
+ db18c31b9532faa75cad24a56c67b3e0 3676 main/binary-amd64/Packages.gz
+ ae005f10144031c938b5d837cf19ea02 9445 main/binary-amd64/Packages
 SHA256:
- 10d810d5befd621b4dc0c49247ad74d6929e87954786b207d6ddfc6d02f8f9a4 3374 main/binary-amd64/Packages.gz
- 6ed35af0c3737b7b017a8ef53b493786b958ececbdbfaeea08fedff88101a30a 8688 main/binary-amd64/Packages
+ c81841d2936706b1629c197ccfe73c714518fe3514dbd76c7cc7abe314181d66 3676 main/binary-amd64/Packages.gz
+ 6df9488513bc41750e8fa7de1678a293c3cc6b096f876b7caef182cb87d020f8 9445 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsWcYIACgkQYZsIBm5H
-LRkarAv9H3QjHD8na9sItcucfHFt+3lKhSG6HsFPALtEOg7ptpFOY8wCsn8K3pdm
-2x2VkHelH5xfX+yF03rhdbU+eYOQEttc+Sq03G5PpWJY1mKMXrmCLGeAQfQzLkvr
-x9D8U5/oD0c3oYYHQjMmo8HvfLrHiFSs0zUSD06M1sUlidmlHtzQ6B36jQO+lmsO
-7n1vOQmXsIThBjmi7898/bRrOFg+DYIolmLvj5GdeyE0VXF9JsGqiolOyh/bXGza
-TPK8N4xstnbU8FZamqhx5cDnwoz5VCdgA6PTxFy8GqjqXStoiMi2vbod+f0WtIqZ
-ENrsFEb2hzOQgbXQsu3XNPHGKMMouzmMbxrEsgs/gnaz7AxpHscx8w02ttAN7/nz
-/m9l1kc0WwTBjW1o6ynGshVM5Q0okcZLcITKiWwDDTO9R2GA/TXSwuCMKlv3T0sp
-nzAoELp/1blT9b7EJpnNAzKUhxSJBkcQAG+LVNJ3tgzM58BN+t4NSyuhHsKrddLT
-rScCBKlM
-=M49A
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsWcZsACgkQYZsIBm5H
+LRn5iAwAjjPRdMN4gkHWL/qlKkRXZGGSM+usZ+RCy3LMnBIRZHRg6ouX/A4F6/z7
+Xhf16zbofbzdqFilLH6lGRkDqYx69QyTnsbKS2Ujss26YhgIRkphqK9BayMe+1Cd
+oPe37RsdtTCTSvE2fiUCHcRN3zZV5J7v2VZJyayjGCRJX+cxqKg23MTtjYpZEww/
+JzR3b9syD2kyREdHeToMa+mN9R6eisbNB227u+ZE+XUqqV7Uvb9j8HbKTGto0eGb
+fhXsfUCIlrbpL5l+Yn45L33CtFBrXH01QuIS3OvaLdLj4sUm05JrPrGCAN2mmPHp
+60v2BJ6N1HTeUka7swFYCdKa5RJ+ruAG4t0U+mtpjBR91Pky/k41rAg8CZEp/i6D
+qLm2NE2sd8g+fQE/1rgN/ouYZPPMaAEcqwBeaj6Kj5l9T68T6abjRTkIWvFUrpln
+nHIN1oATXPgSAkfK1zdJL+B4CSqbAa5bVzKMjCXCLQRxLWmS0Q1g7XzV03p9gSsC
+AdDbVHex
+=E85x
 -----END PGP SIGNATURE-----
