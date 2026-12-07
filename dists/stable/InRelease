@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Sun, 06 Dec 2026 06:23:21 +0000
+Date: Mon, 07 Dec 2026 08:42:42 +0000
 MD5Sum:
- b815f11ed90f9ea7d6d70c9ad578a719 3669 main/binary-amd64/Packages.gz
- 3e6b8f6831672cce58d1716a59c3f52c 9424 main/binary-amd64/Packages
+ 16f9ac70020e87739f076d9fb5b38771 3374 main/binary-amd64/Packages.gz
+ 190d9760c3c785933e81c7ecbeec857e 8688 main/binary-amd64/Packages
 SHA256:
- 0abf49135de167f274e6f9f36b6047e431f50d7bdb13f618fc1617fd55032f68 3669 main/binary-amd64/Packages.gz
- 365b0d623a53e6f6541b322b5ae8dff3d409d91b3b60ca9f43c81f9b61da80af 9424 main/binary-amd64/Packages
+ 10d810d5befd621b4dc0c49247ad74d6929e87954786b207d6ddfc6d02f8f9a4 3374 main/binary-amd64/Packages.gz
+ 6ed35af0c3737b7b017a8ef53b493786b958ececbdbfaeea08fedff88101a30a 8688 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsU/1kACgkQYZsIBm5H
-LRkj4Qv/S5zxNsSEPpCMu1aLx8ipUpk2R0wnjJPD2vsYARZeSGoY+Dr8EasdfRvL
-jxo/1Uq9tmKLsddMoMimpCphCnWhEvzkjFqH47Emsbm3LLCfOnmnHT86s6vp2xm7
-xnNCQ1Cp+DqNPc9G4nSULmW+0FZao7IAvdwfNJrLPcN8jtbg7u8T419o4Mx5wkKR
-lQzr7aLKW/pRenlUWtye/CCOkK700SSXnzLDYEdJnpDvh+L6yfMjL6kwrKNrPNMW
-RZvwX1KBIWa8KNthfXSzqnO7nip69Ru8WMzkuRvtg4oUHJNulBO6B86T1BGlINhN
-BogUFMcUkdx763r8yd4zM4UXK7xcpQx7pwnOk0Rn3o5sSOyps7p4+O5DeaoGXjnI
-TuYG/lEaPecqd2Nou/O6r7yJrO5JyT2nBe9b+FJGFHwnzHuf0nO9WjxGunS5KufK
-MfceExNIqlqwF26nidI+bfc1o04ykndXjqgPLU3h2csg8wDcJtBWqcazfMJdBihy
-HkJgDoD1
-=QH+X
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsWcYIACgkQYZsIBm5H
+LRkarAv9H3QjHD8na9sItcucfHFt+3lKhSG6HsFPALtEOg7ptpFOY8wCsn8K3pdm
+2x2VkHelH5xfX+yF03rhdbU+eYOQEttc+Sq03G5PpWJY1mKMXrmCLGeAQfQzLkvr
+x9D8U5/oD0c3oYYHQjMmo8HvfLrHiFSs0zUSD06M1sUlidmlHtzQ6B36jQO+lmsO
+7n1vOQmXsIThBjmi7898/bRrOFg+DYIolmLvj5GdeyE0VXF9JsGqiolOyh/bXGza
+TPK8N4xstnbU8FZamqhx5cDnwoz5VCdgA6PTxFy8GqjqXStoiMi2vbod+f0WtIqZ
+ENrsFEb2hzOQgbXQsu3XNPHGKMMouzmMbxrEsgs/gnaz7AxpHscx8w02ttAN7/nz
+/m9l1kc0WwTBjW1o6ynGshVM5Q0okcZLcITKiWwDDTO9R2GA/TXSwuCMKlv3T0sp
+nzAoELp/1blT9b7EJpnNAzKUhxSJBkcQAG+LVNJ3tgzM58BN+t4NSyuhHsKrddLT
+rScCBKlM
+=M49A
 -----END PGP SIGNATURE-----
