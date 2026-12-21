@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Mon, 21 Dec 2026 02:57:17 +0000
+Date: Mon, 21 Dec 2026 03:06:12 +0000
 MD5Sum:
- 022494eadb7f31bf26a1e287cc826a2c 3712 main/binary-amd64/Packages.gz
- b32912c8c39c405da6df02e917bced5e 9508 main/binary-amd64/Packages
+ d23fb18950cbd1bed0d686ff45166452 3701 main/binary-amd64/Packages.gz
+ be2efb51548556e5d0619978fae1f379 9498 main/binary-amd64/Packages
 SHA256:
- caae4105b39a771212340997c24646eaae631e1407994f0ac3fba7ad0ce03190 3712 main/binary-amd64/Packages.gz
- 1fde287d3636d1e68aa9426c14b58f04035b159dc029fe077a316b6bed164b17 9508 main/binary-amd64/Packages
+ c1ee7ba4c6552430baf7b2341e708c30156fe5534177f989b20ec178dba10608 3701 main/binary-amd64/Packages.gz
+ e251f46b5afb13ba9ad8b9a537653b31f85e169a84eb850ffbfaa03806b6bd23 9498 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsolY0ACgkQYZsIBm5H
-LRlxyAv5AaBGE2AnUjAEo9eb8aJ8obbFVfZzeJdyNCDIKtGi4vjBDh186ZYsHA1+
-hYbg1Iu+pbe2O+8zl/m3X4UXzEBj/U5s9asxax5MkmtdozA1y21y1zesGh5Q7YFu
-isYN/OBXq26ONU5Sxl1KRt4l8nDOCUOqQLFpNysU75x5uWWf5c2e6kzrmXoIwV+1
-qgXmbil4py41RVm0kKhjO4kdEKaFm2OlYzEtv8y98npJL1Lx6oPC/xmSsUi837OS
-cpUFvHCo3YpLWdwkWo64/0m6aPwDnBHVMtqybEQErnbZD236TZQkfE2IjR38Ah7e
-LdFLUgPm+0mymcz8mc4ClleZbRvP4ZP9zYjofyhjLBwGx6EJNUcSxQRYnq4pDOjW
-QDI2fwBUYZt+bbktLHz8R0LoGGI9I52UhvF07JM3ySDQM8yw1H+TQjAi3WMa63EN
-1KRXleGUfjn5oBA6TTHuROACD3SgpHytJr1gzci24Q3gr5hCWIrMgYhip8gltTLT
-DjKz5JrA
-=mEA+
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsol6QACgkQYZsIBm5H
+LRnZNgwAnKSjtRZyMGlEsV1iJjyu6klkPZ9mxUijacNcPMghVSmoONSJXfbqTX41
+IwSqWi4d3jh09RCaDb39rbqnUv6LKhaN72t/9WRFe5+DY1ls6fFKkHFKj58Ble5f
+bjNQQfYr28RyWES4XmaRWnqF2lzDwOcAKwfcpzrzntxGUb04Yhw5kTufs+RttF0B
+HWgl42LLqiGW63swBbVL+IIIy4noYW1k76OKf8fg9Zfw4xS/t3YLV9O1j94YLjGG
+bzuqzDXXFwljY5EVGAL5Csyqe7/hoMWfvcdvviuIzqPAQ0+ZcAeApBMPEBK2NK/v
+9TzSi/mI76pM0Nm/PRB30DdxYffGIvTFIBrJsU5MkA0c8jHkHG2Y/Y7mASWHKPT+
+QGcYZkRo/V9xpZ1OkvuA40IM/Zpa041frcyybqmw/5EBArvRtql/7Ra6LNlTh9Go
+vIFDDgYcDqy5SmnsZJfMtmsBIhNRpjo0djF75ogjV0k5UtbeTlhmKo3lqrN3MKhd
+2T/0PIuf
+=TNFE
 -----END PGP SIGNATURE-----
