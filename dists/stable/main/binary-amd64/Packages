@@ -235,13 +235,13 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-clientweb-plugin_2.10_amd64.deb
-Size: 564012
-MD5sum: 5f2c67bda4d08e11897e19769a1970e6
-SHA1: ac4c3bf9116d390c3a804f28a4a975bd564139b1
-SHA256: d9034a253107a97a425e3f181903c0b8c4ae21eef3d94fb9242999e7f11aa84f
+Size: 563468
+MD5sum: 92f1c52f1c66d9d1a44b2bab124a45d7
+SHA1: f6ef26faf63b570468373383fc4defe4511775dd
+SHA256: ef7f727db51178a2a1c9563d39e002f9de6ce885e4381dcbdf9dab7eea1d7579
 Section: misc
 Priority: optional
-Description: ClientWeb embedded-browser plugin for Terminal9 (terminal9 plugin system)
+Description: ClientWeb embedded-browser plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-kodachi-plugin
 Version: 1.2
@@ -249,13 +249,13 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-kodachi-plugin_1.2_amd64.deb
-Size: 18028
-MD5sum: d3c7e8e512399c15012e4271ebe3ca48
-SHA1: 2f262d3cb1db7340052ea3e20f49a35a8e7acc61
-SHA256: aefdfa75a9b7213acd869d889922c85b31bd134ba8fabfc5d1a63badd7079af0
+Size: 18244
+MD5sum: d713cc4dc705b23759e940177499e7d1
+SHA1: 4c7a395a059a99968e5658bc6ed72471a081189e
+SHA256: 6d35d4b72b2b937fdfbb69ac8da2b0b1e2d38c55baf23e7375dd179b3cecd4f9
 Section: misc
 Priority: optional
-Description: 9vm Kodachi VM appliance plugin for Terminal9 (terminal9 plugin system)
+Description: 9vm Kodachi VM appliance plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-putty-plugin
 Version: 1.7
@@ -263,13 +263,13 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-putty-plugin_1.7_amd64.deb
-Size: 612848
-MD5sum: 75f0501a769cf9a1f84966517fa3c35c
-SHA1: a5b2baf030961ec7cc925b5d28a79da72e137dd9
-SHA256: cb07d083bf2357bee111e7d97523422dade8501e74df73e326fe2fcaf93a7c68
+Size: 612700
+MD5sum: c9cc8d11839d38e035e0c0c50a7c48da
+SHA1: 9365a03951f07d5332b711c64039db6a1e7b5bd2
+SHA256: f36f94a67e51f682a33720a881b9168d4ad7c1675a326f2441ac07f9f4d68de4
 Section: misc
 Priority: optional
-Description: PuTTY SSH/Telnet session plugin for Terminal9 (terminal9 plugin system)
+Description: PuTTY SSH/Telnet session plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-script-tester-plugin
 Version: 1.3
@@ -277,13 +277,13 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-script-tester-plugin_1.3_amd64.deb
-Size: 306536
-MD5sum: 434308b7c522b7e312cf40ae6c3e5778
-SHA1: 182fa3e2c2c691b5af833e95088ce11e505e32f5
-SHA256: 39d9d96553fe790a35b118ea2430364f4c3a5c595e72c70d41a438f56086fde0
+Size: 306724
+MD5sum: 557c4a20682abd68c6f2282acc35701e
+SHA1: 7559a15f86b58457f2b09c1ec72974d3203cd8ad
+SHA256: c9c10b25a48cd5c506d68c283c839a8d5b49eaa1f3d8b6de5226756bb63dac01
 Section: misc
 Priority: optional
-Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system)
+Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-ssh-plugin
 Version: 1.8
@@ -291,13 +291,13 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-ssh-plugin_1.8_amd64.deb
-Size: 154948
-MD5sum: 06b96acf2043073d9e11d48d48706200
-SHA1: 15db682643401bc3885997ea1b2726446ca447d9
-SHA256: 0ca714f5c0592ad23200408fc5c8db7dd8112b4a8a16427b32769e6360d01dfb
+Size: 154800
+MD5sum: 1821f65d69f26b6d32ad065bb1f23310
+SHA1: bc4c177f0a90c5dfad331a3d2b31660114bf9811
+SHA256: e91e417f913d23a635ab85fded67202ec489929969c20783cdf42e40c7253500
 Section: misc
 Priority: optional
-Description: PuTTY-style SSH terminal plugin for Terminal9 (terminal9 plugin system)
+Description: PuTTY-style SSH terminal plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: vpnman
 Version: 1.0.1
