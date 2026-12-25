@@ -238,10 +238,10 @@ Conflicts: terminal9-script-tester-plugin
 Replaces: terminal9-script-tester-plugin
 Provides: terminal9-script-tester-plugin
 Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.3_amd64.deb
-Size: 306716
-MD5sum: 8f66025519008b77457a5b09d298111f
-SHA1: 567cb2849bbb43411c09b36fb03de44bdf6958b8
-SHA256: ca44b43066278e6708c833038e33afc3693eb9faeb767c211ee8f11bf20b91b1
+Size: 306840
+MD5sum: bd7b7d33bcf772e16650d1faee25c48b
+SHA1: 22c52ca02f99b91ab13784c26bf116206376da3d
+SHA256: 43b7429c33795ae2f480059659ccee01180dedce899ec730c699bd9c536545eb
 Section: misc
 Priority: optional
 Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
@@ -252,10 +252,10 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-clientweb-plugin_2.10_amd64.deb
-Size: 563468
-MD5sum: 92f1c52f1c66d9d1a44b2bab124a45d7
-SHA1: f6ef26faf63b570468373383fc4defe4511775dd
-SHA256: ef7f727db51178a2a1c9563d39e002f9de6ce885e4381dcbdf9dab7eea1d7579
+Size: 564440
+MD5sum: 2e531943ba2c9ffa8251c64ab9ee11ad
+SHA1: bd5b2ffdcc91ca961aadcf2bcc4bdffbbe1143bd
+SHA256: 16e9707f1c93cc5771287f8aa258c9a0f63ea153597e566bb482251758759126
 Section: misc
 Priority: optional
 Description: ClientWeb embedded-browser plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
@@ -280,10 +280,10 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-putty-plugin_1.7_amd64.deb
-Size: 612700
-MD5sum: c9cc8d11839d38e035e0c0c50a7c48da
-SHA1: 9365a03951f07d5332b711c64039db6a1e7b5bd2
-SHA256: f36f94a67e51f682a33720a881b9168d4ad7c1675a326f2441ac07f9f4d68de4
+Size: 612932
+MD5sum: 3c9e151132ce739e85c4e140f85f4aa7
+SHA1: 25648b8573c4ef5ceba37d4a3562f937717cbc40
+SHA256: a6bc76bc9f402827a277fa789da8161448431d1dd00b2e35b7a2dd3254850893
 Section: misc
 Priority: optional
 Description: PuTTY SSH/Telnet session plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
@@ -294,10 +294,10 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-ssh-plugin_1.8_amd64.deb
-Size: 154800
-MD5sum: 1821f65d69f26b6d32ad065bb1f23310
-SHA1: bc4c177f0a90c5dfad331a3d2b31660114bf9811
-SHA256: e91e417f913d23a635ab85fded67202ec489929969c20783cdf42e40c7253500
+Size: 155084
+MD5sum: 50d7a383794c527d882d2bf39c9fad2d
+SHA1: 8a9b2d0f02e4a5af2abff83e410bac462abea320
+SHA256: 8dfd9715909103c21d858b515b615b39776400e4d8ae35b4317301c9988f20bb
 Section: misc
 Priority: optional
 Description: PuTTY-style SSH terminal plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
