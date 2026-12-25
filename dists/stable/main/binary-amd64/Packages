@@ -229,6 +229,76 @@ Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
+Package: terminal9-clientweb-plugin
+Version: 2.10
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Filename: dists/stable/main/binary-amd64/terminal9-clientweb-plugin_2.10_amd64.deb
+Size: 564012
+MD5sum: 5f2c67bda4d08e11897e19769a1970e6
+SHA1: ac4c3bf9116d390c3a804f28a4a975bd564139b1
+SHA256: d9034a253107a97a425e3f181903c0b8c4ae21eef3d94fb9242999e7f11aa84f
+Section: misc
+Priority: optional
+Description: ClientWeb embedded-browser plugin for Terminal9 (terminal9 plugin system)
+
+Package: terminal9-kodachi-plugin
+Version: 1.2
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Filename: dists/stable/main/binary-amd64/terminal9-kodachi-plugin_1.2_amd64.deb
+Size: 18028
+MD5sum: d3c7e8e512399c15012e4271ebe3ca48
+SHA1: 2f262d3cb1db7340052ea3e20f49a35a8e7acc61
+SHA256: aefdfa75a9b7213acd869d889922c85b31bd134ba8fabfc5d1a63badd7079af0
+Section: misc
+Priority: optional
+Description: 9vm Kodachi VM appliance plugin for Terminal9 (terminal9 plugin system)
+
+Package: terminal9-putty-plugin
+Version: 1.7
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Filename: dists/stable/main/binary-amd64/terminal9-putty-plugin_1.7_amd64.deb
+Size: 612848
+MD5sum: 75f0501a769cf9a1f84966517fa3c35c
+SHA1: a5b2baf030961ec7cc925b5d28a79da72e137dd9
+SHA256: cb07d083bf2357bee111e7d97523422dade8501e74df73e326fe2fcaf93a7c68
+Section: misc
+Priority: optional
+Description: PuTTY SSH/Telnet session plugin for Terminal9 (terminal9 plugin system)
+
+Package: terminal9-script-tester-plugin
+Version: 1.3
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Filename: dists/stable/main/binary-amd64/terminal9-script-tester-plugin_1.3_amd64.deb
+Size: 306536
+MD5sum: 434308b7c522b7e312cf40ae6c3e5778
+SHA1: 182fa3e2c2c691b5af833e95088ce11e505e32f5
+SHA256: 39d9d96553fe790a35b118ea2430364f4c3a5c595e72c70d41a438f56086fde0
+Section: misc
+Priority: optional
+Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system)
+
+Package: terminal9-ssh-plugin
+Version: 1.8
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Filename: dists/stable/main/binary-amd64/terminal9-ssh-plugin_1.8_amd64.deb
+Size: 154948
+MD5sum: 06b96acf2043073d9e11d48d48706200
+SHA1: 15db682643401bc3885997ea1b2726446ca447d9
+SHA256: 0ca714f5c0592ad23200408fc5c8db7dd8112b4a8a16427b32769e6360d01dfb
+Section: misc
+Priority: optional
+Description: PuTTY-style SSH terminal plugin for Terminal9 (terminal9 plugin system)
+
 Package: vpnman
 Version: 1.0.1
 Architecture: all
