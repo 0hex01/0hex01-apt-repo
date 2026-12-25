@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Fri, 25 Dec 2026 16:05:49 +0000
+Date: Fri, 25 Dec 2026 16:51:36 +0000
 MD5Sum:
- 2c272da9f142521b60608f1c4082d1a2 4416 main/binary-amd64/Packages.gz
- e546a3ff20ad831b06193f51563cc57a 12067 main/binary-amd64/Packages
+ 8adab749e2f084bfa04c6c9c90e40141 4419 main/binary-amd64/Packages.gz
+ 8094224c15a4578416ef134937d4fef3 12162 main/binary-amd64/Packages
 SHA256:
- be3fe898ae5d361e70d88d5bd865101969cc8ac2c547a0721d33db3580f97e15 4416 main/binary-amd64/Packages.gz
- 7e5869beaee9641f10b427db9650d4c63bd58cf0140972b9c4d3fee089535104 12067 main/binary-amd64/Packages
+ 1031b33f495886ad0d61c6c77871edfd69f708ba7cc148df1ef479523eab1ea3 4419 main/binary-amd64/Packages.gz
+ ad7d0e0b222103a34c67f6f1d72a6c4222dbcd586c2be6e396c64b3903165480 12162 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsulF0ACgkQYZsIBm5H
-LRk5bgwAjPpW9Bd1IjdzH7ART7u+/9CVTulisHBwB6Q+uK0ST5cWjpvE7JTPOhMD
-rrcgz5yb053K6i9zDDU5ycR90qgpDcYVMNCGh6D6/LsbBuPB9V+1KpXjyVjkVqLF
-+3OMW4vlMX7yT6VQ4JrvEc+39xPGav82qJr7a0zfVKKbD4uYvWnrugO4zVXXrMg8
-Zx+o+e5Wj5sGccjGGcAI+zMIXL+Dj2MHPdwPRjnVfAvp+5p848x0TJMP8hNvZ0KE
-tk911qLNRhXJA74af17dk4yILrwq5NWUkEQzRvAcGNc0pbSO3XueNsfXXFFd4Sgp
-68+YNkau0xCGJEiiLyfEQknBxwScIUriqmjSwCdN6Ol3IGgT3+UI4d+Qxc6pboyw
-nka0EWgxOdWHTLxa8qa2+Zil575GxWzyA1YIaGikrvtVVIlBjyC9YSh/K2z47OAD
-Vd+DxgxWkZlvPp83qVmldLatiIJMaRKymgGDpDeOYRBMU82F66Gf5BfONrHFUK6i
-9NZIPsRo
-=MMra
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsunxgACgkQYZsIBm5H
+LRkJGwv/dwmOYucRMBBqGay5sl6/n+TFG40g/JCOuQX3Mq3kX+T7h5auvPhltWGD
+2Jt1nf5tUS9USAdsBtjtfq8xh/IQ3p6qwaEn4K2U61sTb9btT5nDvHJwPy43P2tp
+u4Fcsa22VR3+lkaMBa9CUx0EzgaKXeDcDqZ0e97mjH81H0qfIDYpoukM82NLXT9g
+4HEl0Mjx8z2FwgRphbZ723jO8klwrrqSUFqla7QOF39ACCCXi7o5tEbd5YBHGNWa
+Bc7TatDHo/ltCHTmPfI4jIGPqtM/Vra3R0sen9aolAjeChKK++bh6/pdVxnYQWkw
+TQo4u2qMLq4FA9D/lrm3mcb1x7tkHaCh1sPyrh/eHseB3w5nrc2PC2wJuceKn6Ub
+E+Kw+7E6s+ECgZGUajle1Rc7U/nSpeNGxzOVNUCZnUkm0HnHsQBYvms/Ziurctca
+JAu2Zc0dSfsqm4vH5HROV8eKYqg8osceGpg1ay2niniFd3nRk5E4C+2XRGSQSrZQ
+qFmP4+Hn
+=UzTy
 -----END PGP SIGNATURE-----
