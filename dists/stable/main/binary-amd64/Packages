@@ -229,6 +229,23 @@ Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
+Package: terminal9-9lab-plugin
+Version: 1.3
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Conflicts: terminal9-script-tester-plugin
+Replaces: terminal9-script-tester-plugin
+Provides: terminal9-script-tester-plugin
+Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.3_amd64.deb
+Size: 306716
+MD5sum: 8f66025519008b77457a5b09d298111f
+SHA1: 567cb2849bbb43411c09b36fb03de44bdf6958b8
+SHA256: ca44b43066278e6708c833038e33afc3693eb9faeb767c211ee8f11bf20b91b1
+Section: misc
+Priority: optional
+Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
+
 Package: terminal9-clientweb-plugin
 Version: 2.10
 Architecture: amd64
@@ -270,20 +287,6 @@ SHA256: f36f94a67e51f682a33720a881b9168d4ad7c1675a326f2441ac07f9f4d68de4
 Section: misc
 Priority: optional
 Description: PuTTY SSH/Telnet session plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
-
-Package: terminal9-script-tester-plugin
-Version: 1.3
-Architecture: amd64
-Maintainer: 0hex01 <0hex01@primarymail.org>
-Depends: terminal9 (>= 3.1)
-Filename: dists/stable/main/binary-amd64/terminal9-script-tester-plugin_1.3_amd64.deb
-Size: 306724
-MD5sum: 557c4a20682abd68c6f2282acc35701e
-SHA1: 7559a15f86b58457f2b09c1ec72974d3203cd8ad
-SHA256: c9c10b25a48cd5c506d68c283c839a8d5b49eaa1f3d8b6de5226756bb63dac01
-Section: misc
-Priority: optional
-Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-ssh-plugin
 Version: 1.8
