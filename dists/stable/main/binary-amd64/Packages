@@ -215,16 +215,16 @@ Description: Debian shortcut manager. Created by 0hex01.
  Debian shortcut manager for creating and deleting command shortcuts
 
 Package: terminal9
-Version: 3.3
+Version: 3.4
 Architecture: amd64
 Maintainer: 0hex01
 Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
 Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
-Filename: dists/stable/main/binary-amd64/terminal9-3.3.deb
-Size: 2437364
-MD5sum: 6f4b498608e5c374487a6cce72c209aa
-SHA1: c5c7883b59b2de6d33a860f00d2fa529cd1f5f1c
-SHA256: cb02ccd1158f9b2281bfed13772517c61cae88960fec9b05dca5b1c52cccc5a7
+Filename: dists/stable/main/binary-amd64/terminal9-3.4.deb
+Size: 2437924
+MD5sum: ed5b2ec9b18e705a0c8cb07cfca8c3cc
+SHA1: 6265b246238a059f25ec77c7869d4d15d9eceb13
+SHA256: 569725c9e6ac1eeb16dacf56e0788123ee78fb669a6a072c8babfb80d573f806
 Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
