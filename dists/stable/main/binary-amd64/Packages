@@ -252,10 +252,10 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-clientweb-plugin_2.11_amd64.deb
-Size: 563704
-MD5sum: 9ac5f736a621240668c250976d14416a
-SHA1: 794be00e9b730f2be593232f91661007a51832f1
-SHA256: f080d0d2eaa05019a5dbe70d071fc84e2547c785b0cf1606923e55fa599bc0fc
+Size: 563720
+MD5sum: 5166b50cae67c2af4cf0b01891d9ae18
+SHA1: 93a629e67323166529243cd43586c37575027e7e
+SHA256: a96f6373e5cc6653a3b565ae186889347bfaecd9d6bc4291cfa9a75c0fa53f6e
 Section: misc
 Priority: optional
 Description: ClientWeb embedded-browser plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
