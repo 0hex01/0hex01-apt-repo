@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Sat, 26 Dec 2026 13:00:48 +0000
+Date: Sat, 26 Dec 2026 13:05:56 +0000
 MD5Sum:
- bd194979656189e01a8b864470815639 4455 main/binary-amd64/Packages.gz
- 155a82418e2f9fe9d098fe0eb9b4622a 12268 main/binary-amd64/Packages
+ 2fd8addc7a5895eb91352c17691c6d7b 4454 main/binary-amd64/Packages.gz
+ c4d8aafd2e003444e20708c1aab51ad2 12268 main/binary-amd64/Packages
 SHA256:
- a5117f883ffda086579032afdfd2d908a4ad9730e7832368a1b7c94b5649c668 4455 main/binary-amd64/Packages.gz
- 948d86dd04fa6e36e6b1aa2f54e24f9bafbd880b1e2348bf3651df2f20d075f3 12268 main/binary-amd64/Packages
+ 5d451d5f763e087641dcc59d2d9304aceecc5e1b834d6080732048fc850c0f8f 4454 main/binary-amd64/Packages.gz
+ b9169b607522a4a2bbcf3010802d649e9eed93af5a69f82da397c1d6145f8c23 12268 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsvuoAACgkQYZsIBm5H
-LRk8CQv+Lojk1e6wQclPtYLtOx+2+kBRD9jAWvBn7NnX/UpEKUliC2w8ify47zZU
-5Vi1kqNYmPsy+d31H1MOBm/168SUkp+E4VswGPtVKWCZfweEjwSNuUAdMMgsD0H/
-WtCfmKdPDmc9coXNWa+t3NGuHvSIdrcR+LE2HHjHlzBNQap1tg6tVuTcrETEbXHf
-2znD/xY0sVwKuZbjah1KJyAvpEiRVn3XqokMehai1UVavFN0wFUv2eBqs8zraU58
-nLfIeHFA2Lsc1bgFH3bj8mG4Ln41+VDMxLYTIUGVuXFD6MzFUNwIZISQ2XdkF5dt
-6eEoVX8LnjL76YP5LFrK7T3AJ3rbu2vWJbUYky/EPu8Xl0zTd+jJ395NHGvefCMu
-TxdqHjeSheyt7YRTlOaCcD6gZM8O45SNfZA6kkc9D7A963T31BH5vo/hZlcFh2M+
-hWzTkYlZ3v9FX392YA+Iwkaple8P51m4AHTGFu63p2l+vl4ck0kVLsK6ZoakProv
-ApV6AHgt
-=5uVO
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsvu7QACgkQYZsIBm5H
+LRn14wv/allHZkzT+uPz7OscdNgVz4852LD+eN/GEDYaIu1piMIzV80C7AH7s2D6
+jDwEHUM/cB5vQnLMVbgtw7RAhWPYT6uqqaQjGr6HICbomvZN/IVD35VOp2tIsv3D
+siJcctVM65FmCbsa//maVHJxzDr3ZInzi/CByNngdN8vDa2RTEBYWpzH/lknHigm
+zUJm2cRaORUtk5utOUt0P27g8QqJZfn/K63QQ1oJRIrVtfaqaDqxbpHlEnv6djKC
+eC9r2OFmeh9KvM0MqjyRz/OOk9/Ai6eSem/opXFhdoMe39tfvGr7Pj3DLQjp15+f
+xSPJrHSWZB1Djh5pDRIs+KcAwgRHCzns9iMvSQN/8dWtlwEcfSudZ4qMmYDaz9ci
+MnGrd7THY523ZkWydS1yGguUeLIc8Vgqavt78X4b9vRsaPptOICxt0W58EjGVbKi
+/CXy7RDl/S3jb6/RjsiVA400bRrGShXOfU8/NT+qIFQfau0CCtx8mcL0Vn1U4MEM
+Vb8Hq5iI
+=UC2J
 -----END PGP SIGNATURE-----
