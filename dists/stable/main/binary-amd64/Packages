@@ -230,18 +230,18 @@ Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
 Package: terminal9-9lab-plugin
-Version: 1.4
+Version: 1.5
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Conflicts: terminal9-script-tester-plugin
 Replaces: terminal9-script-tester-plugin
 Provides: terminal9-script-tester-plugin
-Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.4_amd64.deb
-Size: 307076
-MD5sum: d6997f37df4d8f729b1dcfc6857e342d
-SHA1: 784a9327deac37a82c053505f202b79275849660
-SHA256: ae00f3639470e4145c4ff16c4359652190e687c8a94a4d364f413ba9d4df8d2a
+Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.5_amd64.deb
+Size: 307196
+MD5sum: 2f5c921f4acaf28067329c9edd49270a
+SHA1: 013aaedd96da91a89e2ef4ba38536b9fc6099baa
+SHA256: 04ffe3d6845169a7c94653bae43c7907b22ee1b78ce966f57b27641a2a3b85bd
 Section: misc
 Priority: optional
 Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
