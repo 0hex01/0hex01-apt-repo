@@ -215,19 +215,47 @@ Description: Debian shortcut manager. Created by 0hex01.
  Debian shortcut manager for creating and deleting command shortcuts
 
 Package: terminal9
-Version: 3.9.1
+Version: 3.9.4
 Architecture: amd64
 Maintainer: 0hex01
 Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
 Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
-Filename: dists/stable/main/binary-amd64/terminal9-3.9.1.deb
-Size: 2984276
-MD5sum: d2273d6c9ee9efd871fc26d4ed3c53bf
-SHA1: cf44596b91b09c87717709cd3ce27bb7b58ea9a9
-SHA256: 33b98ff1d74d9b39f1f3ac1177c067edbe431efc080b79d1f7ecf4b45f38a889
+Filename: dists/stable/main/binary-amd64/terminal9_3.9.4_amd64.deb
+Size: 2987892
+MD5sum: 14beaf4f46e8465a2dc8e31fb4bb7399
+SHA1: 36acaa562f793fb1e2c5ffe06c5e51caf21fef76
+SHA256: 461161fa60c76bf146d82d9b3adee80aeb9bad9653917d37fc929eb779724619
 Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
+
+Package: terminal9-9container-plugin
+Version: 1.0
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.0_amd64.deb
+Size: 254260
+MD5sum: e63595f54408703c2c41a055bd9d6c6d
+SHA1: 801ad5e466c7174d2fbd77cee011734e34095460
+SHA256: d72756b8e753624a58df2aa58be7dc3917d55403605667123990ecb9172d1f0e
+Section: misc
+Priority: optional
+Description: 9container distro-container panes for Terminal9 (terminal9 plugin system) Created by 0hex01.
+
+Package: terminal9-9eval-plugin
+Version: 1.0
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Filename: dists/stable/main/binary-amd64/terminal9-9eval-plugin_1.0_amd64.deb
+Size: 38624
+MD5sum: 067789598ef3260f3265d8a965c28086
+SHA1: 3d77295a409c24a71fca3827217c9d8ce4b4e2d3
+SHA256: 6be2f0af4f8139b37810c26d9bc0c7e68947f8d481bc8383a0610c893a39df47
+Section: misc
+Priority: optional
+Description: 9eval code-evaluation commands for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-9lab-plugin
 Version: 1.6
