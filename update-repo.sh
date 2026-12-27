@@ -1,7 +1,7 @@
 #!/bin/bash
 # Script to update apt repository metadata
 
-REPO_DIR="$HOME/apt-repo"
+REPO_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
 DIST="stable"
 COMPONENT="main"
 ARCH="amd64"
