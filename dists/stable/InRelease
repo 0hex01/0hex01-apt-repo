@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Sun, 27 Dec 2026 23:22:11 +0000
+Date: Sun, 27 Dec 2026 23:28:00 +0000
 MD5Sum:
- 78ffd436fcd7595b0e1d29cf9788e0b5 4755 main/binary-amd64/Packages.gz
- d626d81a3a92585011bec06016750611 13350 main/binary-amd64/Packages
+ d4de66092f95d832523fcfec711d7191 4751 main/binary-amd64/Packages.gz
+ aed1c76f03eac9d3bf057fd0f045d45d 13350 main/binary-amd64/Packages
 SHA256:
- 0f5a16cd3275cf99e0d21c5059934dcdf300ea43277e7b89fc2bc4b785b870c6 4755 main/binary-amd64/Packages.gz
- 8cc59668f24118852de2081f369a9602d731c3ff55757c9a4b8f3c2bcd3da3ff 13350 main/binary-amd64/Packages
+ f4130fef6eba7d2033869635313e8ac99397896a0c33f4bba58f60fb9a63a087 4751 main/binary-amd64/Packages.gz
+ da7db10af907b0263572bfddbca78409b51486a9d33b759df1ab14c8f7f0d24b 13350 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsxnaMACgkQYZsIBm5H
-LRmHZAwArPyrRt1AaH+MQckWTpq95Xt5SYVbPiK2/+RsPWRe6n8fvcDwHNC2v95x
-zZbYqS1V4bnELLNWy1SMYBRSSQoNqS7gTd/7GV5Cgy93tEM/zq16NwsdFKUMvkm/
-k9FXhuSxKkSq7dZ/9HRTBrcJdn2RE04UmwDAAE2tdPsId7L5KyeZTds4WNlQdt4M
-o702PdaT/EBgkWKsGTtbwYY/UV7SYH/NM2f18B+H+6v+cztMGyx9r9Ji0XnMTZnm
-MN3vFSb+WqobXcmsov3odqIy5nBeB1QdrnqFj/AavPQAcPQ7nf5DSXHPCPbM4eir
-KrCsPt5Bnm4b7xdlLbCDgeRIWA0+R/3G4Y9skf+L9pa1phZtwvZ69tKeP+BeKl5y
-ZJT5Fd3fZPrjJjcP9iQHeVZ+DPuQnFQt9rDSd/iLkXXogYpiNCDHNT7gNbQ0wpVZ
-wGfIv717l43rLS1NVUT/hw6UC6j8prxarYxhtifnJBKkxq9HYUpwCyFaJu2rBJIZ
-yXHV0hlP
-=udYM
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsxnwAACgkQYZsIBm5H
+LRkf3wwAgeXGuxW3za4jtA/dknUe6M4TJboscz1Tlb6JyRgx/XU9tSgK/Z5lEika
+9tfSzphz9sb+6WRjc2VbXlAcYiF18DYDnf4e9y3RaEFfp93HzFGNwrwpPPMGGNIA
+MOBH7V2BEJxB7JkyHQsaKWjxj953HZmUuqzW/muhatvWi5IT+mtw2b+e5r7GhyFi
+Os7vZXmWkDt1sU72ug4Hqz/cWHOQfb+gtanzP//TfTLTZgKFI5500TMUM/r9Hscr
+y796sUZ1x0gCupOGwVx8o2HBxPr8ZqNdtpWo4KSbFSGiqs4aIxAwaFJh10i8SBWb
+cIsT1rWZGv/F9cWEsPNL1TqN/d5bLc1iF5HSqyRVibso22c2vJuN9AmKAABoveGk
+RaYhoGqpRMhgyz+sn3eLOn6J+/F5S6o9h5OF/S4GgS7GL2gfpFrBNTEmO0+NF6es
++xXb/igF3evdTE/2E/WzdJGYitlGlT0V5WlkGz7zALJkGYTDgAv1aLEO5C6n9n95
+7H+SmD9f
+=SJ68
 -----END PGP SIGNATURE-----
