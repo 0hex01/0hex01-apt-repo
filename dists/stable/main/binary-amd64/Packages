@@ -258,18 +258,18 @@ Priority: optional
 Description: 9eval code-evaluation commands for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-9lab-plugin
-Version: 1.7
+Version: 1.7.1
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Conflicts: terminal9-script-tester-plugin
 Replaces: terminal9-script-tester-plugin
 Provides: terminal9-script-tester-plugin
-Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.7_amd64.deb
-Size: 307932
-MD5sum: 6712712d2f42d9e923258810caf817f7
-SHA1: 9019a02a832f8dc9ae49bd49ff0d6bb136abbb93
-SHA256: e1eda9c7d0976f8d4d02c5f62052a04f7e002a3780ed9e4f6e77f9eb0737f2c0
+Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.7.1_amd64.deb
+Size: 308180
+MD5sum: c95a23e55b21a422a20a513a73969763
+SHA1: 63a165b7d12a8ed648bd7747e2c9555e8901f1d6
+SHA256: dec5ccb04c7c5ae913f3a2eea29129b121eadac38c8fa1945b9796586b2c856e
 Section: misc
 Priority: optional
 Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
