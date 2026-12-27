@@ -215,30 +215,30 @@ Description: Debian shortcut manager. Created by 0hex01.
  Debian shortcut manager for creating and deleting command shortcuts
 
 Package: terminal9
-Version: 3.9.4
+Version: 3.9.5
 Architecture: amd64
 Maintainer: 0hex01
 Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
 Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
-Filename: dists/stable/main/binary-amd64/terminal9_3.9.4_amd64.deb
-Size: 2987892
-MD5sum: 14beaf4f46e8465a2dc8e31fb4bb7399
-SHA1: 36acaa562f793fb1e2c5ffe06c5e51caf21fef76
-SHA256: 461161fa60c76bf146d82d9b3adee80aeb9bad9653917d37fc929eb779724619
+Filename: dists/stable/main/binary-amd64/terminal9_3.9.5_amd64.deb
+Size: 2986768
+MD5sum: 29213dd7a08e3dd6efbd7ffd6d661506
+SHA1: e55498ca19bcdb1d70b49de8ed71b730a69ca3c2
+SHA256: 642ddc93a7071659cae799e1eca2e4a8622ad851c3708ad75ef5a5ef12064d99
 Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
 Package: terminal9-9container-plugin
-Version: 1.0
+Version: 1.1
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
-Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.0_amd64.deb
-Size: 254260
-MD5sum: e63595f54408703c2c41a055bd9d6c6d
-SHA1: 801ad5e466c7174d2fbd77cee011734e34095460
-SHA256: d72756b8e753624a58df2aa58be7dc3917d55403605667123990ecb9172d1f0e
+Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.1_amd64.deb
+Size: 254928
+MD5sum: 5e00248432ada8cfde018a3a0aabc134
+SHA1: b02e9efca7a9e49fb3fbbba578a6540afac3ec34
+SHA256: 0a0e7fe356462d441479ab4d23e7b504cc4d3b3455b784794db66b18c146c125
 Section: misc
 Priority: optional
 Description: 9container distro-container panes for Terminal9 (terminal9 plugin system) Created by 0hex01.
@@ -249,10 +249,10 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-9eval-plugin_1.1_amd64.deb
-Size: 38936
-MD5sum: 4ee59311d756c0ec678688d0b21bd268
-SHA1: 7b90fe5f9c2d0bc8efca91b530eac889749e9dfa
-SHA256: 2df3f4d94ca6058cc1ff54e13240a4c9fce23ecf02827569b9f3e0537561e982
+Size: 39276
+MD5sum: 0724023559358911cca8a319260db66e
+SHA1: ee7c62580d5b40eb135dfb4df62e94c9a3201232
+SHA256: 4f07d675428282bf7124629cad63f974e41c44089f56e20022ef5ba5d6bdf041
 Section: misc
 Priority: optional
 Description: 9eval code-evaluation commands for Terminal9 (terminal9 plugin system) Created by 0hex01.
