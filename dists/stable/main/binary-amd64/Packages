@@ -230,29 +230,29 @@ Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
 Package: terminal9-9container-plugin
-Version: 1.5
+Version: 1.6
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1), podman
-Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.5_amd64.deb
-Size: 256908
-MD5sum: d1e6877af1eb578a77489615f129c3ad
-SHA1: 55e6d4f6d380ca5480e9b0fbbc82933e2c8f2294
-SHA256: e281dd5592f6e89f32a6fb53b4a7b64d94226d6ff8ade7e0698b16383af97256
+Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.6_amd64.deb
+Size: 256996
+MD5sum: ce588f33be573f0c76af8693894d3378
+SHA1: 18f1e8918f508535a137a87d103cbdd8dd2b3674
+SHA256: e5605ae07a46a45a1c76dd6b26797097caa26bf23db88ef44335050ba9b2f250
 Section: misc
 Priority: optional
 Description: 9container distro-container panes for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-9eval-plugin
-Version: 1.2.4
+Version: 1.2.5
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
-Filename: dists/stable/main/binary-amd64/terminal9-9eval-plugin_1.2.4_amd64.deb
-Size: 40112
-MD5sum: 50ef0f8c9e3f6711778060375b377ed1
-SHA1: 42c82f252d4bbef2f9868e2e1a682ff4cb382f7a
-SHA256: 72d072c04d2d342c4d4081f34149a23e82a88de4a330af8e36e7d7da1b456946
+Filename: dists/stable/main/binary-amd64/terminal9-9eval-plugin_1.2.5_amd64.deb
+Size: 40208
+MD5sum: 239172ecca6c6b15e2b07bcf237b49b5
+SHA1: ad7f1c3be2e62e871e5316852b3caf1e2e8228d6
+SHA256: efa218345571e5ffe1c013e890d1c1643a9b9e751a5b7982c0c1b41db826f138
 Section: misc
 Priority: optional
 Description: 9eval code-evaluation commands for Terminal9 (terminal9 plugin system) Created by 0hex01.
