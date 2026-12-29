@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Tue, 29 Dec 2026 19:22:52 +0000
+Date: Tue, 29 Dec 2026 19:26:17 +0000
 MD5Sum:
- c28e6d0d91041a12d937aed7df89e3b4 4795 main/binary-amd64/Packages.gz
+ f36b6d13d0a2d98b139f254b1e61cd51 4795 main/binary-amd64/Packages.gz
  b18bd33bd7cbfaa54770101aad32691b 13461 main/binary-amd64/Packages
 SHA256:
- f2c33b03bfa2df9f32867d6eae81aac97ab480fd958a6ba60e80ab177755e97f 4795 main/binary-amd64/Packages.gz
+ 91715fd6fe9bd5c49817d33f4906152d075073382b7e9e91da3c2ec7134b20c6 4795 main/binary-amd64/Packages.gz
  c890c459a4ceb871defb3cb55ae701454eec4d50b4faf855fe510f2dc7415da7 13461 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms0CIwACgkQYZsIBm5H
-LRmM2gv+PMKl+mI6Vz4UZsUa7GRx8ZtvBceu5CB+FyTSf0E2gpkBgKFoBqGC5+Tc
-uzXley1yIykmCmpCZ/FSL7wiamjPZsYRwAP1KXGcyiACGlT68TyjG727XLfdWSNB
-HO6sX2W3fVY1u4+wh3ZXqUAJHNu77Ob8+ltEIyg89qkTBzt9O89CcfnYMmMvHggT
-8EJoC3O6nLqWYmFqGIxSi+OOThMhWxOmARhj4GiIT9AJZNCGmjtAKaT9s+vRB8fD
-ZzDsfuQ0YEsxNeM0yelIOW0hXk6pfUmBkqQn1qCLFUYbdnQAVRY4GgnPhRDu+CRb
-pUzRp5KputGoJm8Z1U2TXDihnHPNosXvxul7Bx4/GD3ccIq+yxDPK/DbuU/0+AM/
-ezcJdFMySrWLG2G1kSu+BAE0EYlOAqdpmPtX7kEAMN01AhTS5jqYfUfhdwMIPdM7
-sRuH8apT4X7iqzRVZBLbacqvpL1H98X2tJjjlsjIF0iweZkOxndvOGV3/q4ofp1w
-StT+tbSv
-=x3kd
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms0CVkACgkQYZsIBm5H
+LRnX/wwAuLE7HLGV3ki80M9aGdaAUTbT5HVmvnxK1nQSw6/fduLAkh0unHI5EbIC
+vb3L8cs7FfRLTgkx+TCD1yFecWVRTk1kPzUWuNwjFUlMWa1havRS7mc/8K1rVImb
+Qc+CBgHqlZUdvBsDN//0g3yniBPaXkArDJN9fBSc4VvpKZ3H58Q8nD5dJHZjhuiJ
+mCqqayxVFAv2oEyb507bTsqJ2HvClx94w7vlIt+1X9FfB3AZ2oFRswZoXHeEWDQS
+DyMwXOCDw7vkRaE8/hWxI9G7pPbTGZUDgldI1HBdbRBHakLDWppgiIQPx+3vg93o
+j+15/Wg3SFIxZ8tDCgRIsmeG7V79kWvNRF30ivuB9YOL8a/crsmGNZow3kWB6lEv
+2UsYCZ2nY2J6BCe6ly7CfiI9JHyM4kw9J2qijtgSpIoOKCksLoRVEy8jketzeyVf
+hdTjywotnveuLlw+BG0AxdRqPnptlqlfLH8P3iKgGuBxhRRH7VMFS12PgG5af+84
+EMA97WUo
+=2weJ
 -----END PGP SIGNATURE-----
