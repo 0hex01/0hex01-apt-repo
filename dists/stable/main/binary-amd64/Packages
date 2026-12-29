@@ -235,10 +235,10 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1), podman
 Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.2_amd64.deb
-Size: 256640
-MD5sum: 9455f1edbc0f4ae1f2d1d9e434030342
-SHA1: 95d7c1df476d93c47b2e7e1f09125b988f70fd7e
-SHA256: f690003a43baabd19bfb16212afc270c4517d7e80d817b6d3dbb1e86f0fde1ea
+Size: 256572
+MD5sum: 44908e88e2137b5c93b5fd869e5d84f9
+SHA1: da9f164016dd089a501de850de755d76d3508594
+SHA256: da9cf99dae04c04f498df5957ac80ee286017b706a74902efda07d90dc4a7a7a
 Section: misc
 Priority: optional
 Description: 9container distro-container panes for Terminal9 (terminal9 plugin system) Created by 0hex01.
