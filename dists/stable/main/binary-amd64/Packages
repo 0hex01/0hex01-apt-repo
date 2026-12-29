@@ -1026,6 +1026,25 @@ Priority: optional
 Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-9lab-plugin
+Version: 1.7.12
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Recommends: strace, clamav
+Suggests: luac
+Conflicts: terminal9-script-tester-plugin
+Replaces: terminal9-script-tester-plugin
+Provides: terminal9-script-tester-plugin
+Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.7.12_amd64.deb
+Size: 315984
+MD5sum: 925ff7b396f400fb4032f7323d99867b
+SHA1: 9aefd92554a1d060d8c3040761795b7d1b9fdcc3
+SHA256: 81a68a80c58dca1b899fcac41006b5914e60b466c5dbf52406b4544a9bb0841f
+Section: misc
+Priority: optional
+Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
+
+Package: terminal9-9lab-plugin
 Version: 1.7.2
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
@@ -1309,6 +1328,20 @@ Size: 20000
 MD5sum: 226a09bcaaeefc064c482476fd5964d0
 SHA1: a6c31ed70866dd48fc664fbf90e7043d6cd5c7fc
 SHA256: 1289e18b89c1a57047f1492a51370f49bb7b6eb309c8875dbe0bcac639a79135
+Section: misc
+Priority: optional
+Description: 9vm Kodachi VM appliance plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
+
+Package: terminal9-kodachi-plugin
+Version: 1.7
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Filename: dists/stable/main/binary-amd64/terminal9-kodachi-plugin_1.7_amd64.deb
+Size: 16800
+MD5sum: d6635f286e16dbc8289ed9e123892f8d
+SHA1: 57acd6f555917e003c0d4a9973ff4d473c1ab38f
+SHA256: 4e37d21a6c01c662e4b7a88b30b3ff14859564e0ab04f7f6d68de8c6b8fa6037
 Section: misc
 Priority: optional
 Description: 9vm Kodachi VM appliance plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
