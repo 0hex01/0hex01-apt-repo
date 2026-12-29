@@ -1292,6 +1292,20 @@ Section: misc
 Priority: optional
 Description: ClientWeb embedded-browser plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
+Package: terminal9-clientweb-plugin
+Version: 2.16
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Filename: dists/stable/main/binary-amd64/terminal9-clientweb-plugin_2.16_amd64.deb
+Size: 565152
+MD5sum: 476ee1451a94fec0b698b9e42307cb73
+SHA1: b7c919efa3b35394842a6cdc16b429e1ca09998c
+SHA256: db44d4374bde0f14a0edd2ba5d261a5d7b81c85992061c539576db8036c97915
+Section: misc
+Priority: optional
+Description: ClientWeb embedded-browser plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
+
 Package: terminal9-kodachi-plugin
 Version: 1.2
 Architecture: amd64

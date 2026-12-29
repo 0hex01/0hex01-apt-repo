@@ -5,10 +5,10 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Tue, 29 Dec 2026 09:07:11 +0000
+Date: Tue, 29 Dec 2026 09:30:27 +0000
 MD5Sum:
- 80f0c58eea0433b66a22e3b5bdbfb21c 12991 main/binary-amd64/Packages.gz
- 9c6a4cf7639003272f33405a4d7d7927 65785 main/binary-amd64/Packages
+ 2b23dab53f8110fdfc81ee82ed921d9f 13090 main/binary-amd64/Packages.gz
+ 003a2e8b0ce874097b7a811f0644d675 66324 main/binary-amd64/Packages
 SHA256:
- cdbd87482ae27e23998875b32eeb915ebf6bd0999d2b0b48869d957f3375145a 12991 main/binary-amd64/Packages.gz
- f94207eb464ab1c8becc42aff531be0194d8e7d8f3d7270e76504a34f46a60e1 65785 main/binary-amd64/Packages
+ 20f131ed920163e074f9e59c28105e81f7905ac05960c4a91b52e95a1fef7119 13090 main/binary-amd64/Packages.gz
+ 7039ace0834bf7eedb31694e5ce787f6086311cb6cf0096b2c77bd80c638d974 66324 main/binary-amd64/Packages
