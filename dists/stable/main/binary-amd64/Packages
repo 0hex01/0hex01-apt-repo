@@ -215,50 +215,50 @@ Description: Debian shortcut manager. Created by 0hex01.
  Debian shortcut manager for creating and deleting command shortcuts
 
 Package: terminal9
-Version: 3.9.15
+Version: 3.9.16
 Architecture: amd64
 Maintainer: 0hex01
 Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
 Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
-Filename: dists/stable/main/binary-amd64/terminal9_3.9.15_amd64.deb
-Size: 2991184
-MD5sum: 504de9219141e7bae819cd79d6ec5a8d
-SHA1: 0382e46aa6129fb4370facc5be7377a88e591c52
-SHA256: 29c33161c00d00ac7714cb9a1adc1cf9ef6d1d10e69d0952f18ee2b8f38fc307
+Filename: dists/stable/main/binary-amd64/terminal9_3.9.16_amd64.deb
+Size: 2991136
+MD5sum: 9426d14740f96179548157e45040fa62
+SHA1: 9a3730243cdf6dc6ab1ef5991958cf469a317a9b
+SHA256: 19cb3b0bd129a195e56544ca6b7aa4aa3528487212364c4ee0c88f5bc6fa0d29
 Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
 Package: terminal9-9container-plugin
-Version: 1.3
+Version: 1.4
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1), podman
-Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.3_amd64.deb
-Size: 256700
-MD5sum: 16ea87cabe39f407abb4bb04510dae65
-SHA1: aec32a6edb5cf6bb241685461f068047597cc113
-SHA256: 5044c4bd3ce1375b5ca0c0ad71bf1ab29c18b987e8ac301c5670c0f6be452adf
+Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.4_amd64.deb
+Size: 256756
+MD5sum: ae8ca981c17f17750894a4f21abc205e
+SHA1: 618ad3d72cff7ff5601c6d972108464a1abd75b4
+SHA256: 11798e689a4911b716a30a9c1af48ff4b3a6954c8dfdb15c6d1b6213eba8278f
 Section: misc
 Priority: optional
 Description: 9container distro-container panes for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-9eval-plugin
-Version: 1.2.2
+Version: 1.2.3
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
-Filename: dists/stable/main/binary-amd64/terminal9-9eval-plugin_1.2.2_amd64.deb
-Size: 39904
-MD5sum: 150a74c30967a5cb99abaf49860eca2e
-SHA1: aaf19c7906cf021c1f8bd3b2ccf507ececacfe17
-SHA256: 5eaa33584dc94d1c985e43bdc13de8111ca63014fc58f668c3e4ec23b0587592
+Filename: dists/stable/main/binary-amd64/terminal9-9eval-plugin_1.2.3_amd64.deb
+Size: 40024
+MD5sum: ce6f3db0f4d7487e8b3aec8dab265409
+SHA1: cd4589800a1c71a6eff74fd01751aa67fc359b0a
+SHA256: 9b4ac0553461a1f4d1b9962f5c0ab2c89f789e1bd161c920f89eadae6e7bc4a9
 Section: misc
 Priority: optional
 Description: 9eval code-evaluation commands for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-9lab-plugin
-Version: 1.7.4
+Version: 1.7.5
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
@@ -267,25 +267,25 @@ Suggests: luac
 Conflicts: terminal9-script-tester-plugin
 Replaces: terminal9-script-tester-plugin
 Provides: terminal9-script-tester-plugin
-Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.7.4_amd64.deb
-Size: 310712
-MD5sum: 55c8a5eb40be2cbc5fce214b4e02c58d
-SHA1: 42cc7b165e7af7e05b9d437ec3290b9890fb47c7
-SHA256: a79838fcfc8b91d5d8f698aa0d30f9080b290e32a3f9542c6954b630aeab7520
+Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.7.5_amd64.deb
+Size: 311032
+MD5sum: d637c727c54569b598c6d72c031c7aa5
+SHA1: a2d07b2c0ec89435f698618e98cc9d68b353e0e2
+SHA256: 833c54be8f0bbfb82e6b3edc486cff02d4a6a5ef9f2897caa3093f29b09c04ec
 Section: misc
 Priority: optional
 Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-clientweb-plugin
-Version: 2.13
+Version: 2.14
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
-Filename: dists/stable/main/binary-amd64/terminal9-clientweb-plugin_2.13_amd64.deb
-Size: 565032
-MD5sum: 819e551da52079fc270fc64b6612bc55
-SHA1: 1c355b4849352d81d9d9df3fa71028906004ffcd
-SHA256: 5c2686c024923d97a6d131c72ea053a9b294d5341714c851e983bfecc1cb2af4
+Filename: dists/stable/main/binary-amd64/terminal9-clientweb-plugin_2.14_amd64.deb
+Size: 564916
+MD5sum: 99b37f3a2375dc262d5092f8a6511027
+SHA1: 567f99d3688e73cee22edbe0e89058a2cf0e847f
+SHA256: cc6e50278923a18e83643194f76950e9f4a091ca8050158712ae2258f1300ea2
 Section: misc
 Priority: optional
 Description: ClientWeb embedded-browser plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
