@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Tue, 29 Dec 2026 04:56:23 +0000
+Date: Tue, 29 Dec 2026 05:06:51 +0000
 MD5Sum:
- a10b50f8679b3d66b9506d075aec9585 4783 main/binary-amd64/Packages.gz
- bf8861525361ae5af4aec89db11c22ff 13406 main/binary-amd64/Packages
+ de40645ffadab2be9dc0ac1fe8a3664e 4781 main/binary-amd64/Packages.gz
+ ae64b1a7ca338312d98b28fa8de5a82d 13406 main/binary-amd64/Packages
 SHA256:
- bf78d73a2d7037a01c0e31a8e40a8eafcee10ed7cfba599a8f89f126c140ae01 4783 main/binary-amd64/Packages.gz
- 77571f88704a2b0e78b1b4857a6726f86e9a5f69c1460491645f9f06ced23c21 13406 main/binary-amd64/Packages
+ 263278e2ef8c909a723bd3e75eea019b54b1248231eb706d7b843fadc476364c 4781 main/binary-amd64/Packages.gz
+ 4cdfc40ede896bde643831f76d48a419041fca6ba729fa8d779560669c2a3f11 13406 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmszPXcACgkQYZsIBm5H
-LRlnfQv+Kp2YUkujpH6JEMLeblsaMsZ0pvvIUKXwPPi5Y4XyjG9XPvJnF3p7J35d
-Lh1n43aEQwmrUpSafN2iFpGmHbzj6GSKJT98RZMG3trmbWS+CKeD06/9jRqfNZAa
-geBR92FLfsBF7lG9D/fT9BEqCjXIfuJTiJX/8PC2ZVEXC1wC3YInxFSHkkF/4mWA
-mfAn0VLtLrmHmn3O0Vi2DO/mKadNOEQWGBmI6Y34d5qKH372FX6shfmYximTqPix
-1A1KprunVa/5LJFEem9kLBD3yt1Hz8Y+ThWe3ofCCFka6NI445xWJrWS9Lr8QfCO
-KY45KJ0SCZnel+1hJRBx4UmJOHVpUYBGWLwDQgTDRonA+7H5c4mNfiAFzhFhUDVE
-uks0+pjyBM0P6w3djHM6TJphWX4ulMxnbpClUd0XQfNAicfTF82bhHULQxWoc2yT
-gTcgzMy1rorwIyJmrDPcLm1SmA4Mv9QBz96gHQH92x7Iiqh2zQuySEN6Bh6Xyle3
-Otbb2hot
-=Ty3m
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmszP+sACgkQYZsIBm5H
+LRmQ/QwAunSo/+68VkDkFDxHXa5pqqyONHlyAh/uia2NB17xlo5cCC6BLp9yfqjd
+jMNum/f4xy8sx7NKNnG7iXsnyAtOdRAny8hHhpKNL7boGwfSwWtQNHHHcSn9eRGZ
+wI4kqAtr05jMq9QppEBiE040dvIxpVdYC+zSP3l7aFn3FbNP9tHDGSopSKuAyyWu
+qBXa0KcMvsNIHAyj4lPwaMB+H9eymuEqHg5rsEyQyAIYIF9O9+VsfK3k1sW8y1j1
+kFwoN8TtyFJL+syMmQCkJMM9nbV2B63lM22d7i+OpbSn911WGDxqdlkJ42zwht5+
+nwIzxzL/vNjdlnTIPKFlRlbyWKUBAOlU8PsmCNRdYjq2pjjdTqSK8N9EnK9/jGA3
+BkprWBjQKhoEYXXVhc9syKIGuDNvd7MzXY8bTLLUVYwlb68NrG4CoLsqd6lZrMl9
+Syap4L3pzcOfaVB1satOP87DGtFA6XY0Rb/b6BzsD523wlBrk8tH23toQ7Gg1xNn
+Ci9hMGo4
+=pE/X
 -----END PGP SIGNATURE-----
