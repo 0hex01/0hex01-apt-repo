@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Tue, 29 Dec 2026 08:14:40 +0000
+Date: Tue, 29 Dec 2026 08:25:19 +0000
 MD5Sum:
- 5bfccba755de4d1a38da3a21a1fa561a 12795 main/binary-amd64/Packages.gz
- bb197638f90c40a2415cafb025ab3f84 64141 main/binary-amd64/Packages
+ 248ef050b361a38aa64dd2a75b927746 12895 main/binary-amd64/Packages.gz
+ 3fb8d8cfe24a6ae683f072a55f559fad 64963 main/binary-amd64/Packages
 SHA256:
- e899155700229733cb8699b15c33c2a248ce4e962b2613202ccc1db79e2c7d49 12795 main/binary-amd64/Packages.gz
- c5e44afa9096e486cbc1886c085693c05dccabf22dc3e598c96b07a697e85f6b 64141 main/binary-amd64/Packages
+ 1f6e7a449207b1fd00305d161074f1c34778f4c758e5b09d91e6cf40bad80cd9 12895 main/binary-amd64/Packages.gz
+ 391314c31c78a4e4fc7ef1127dfcda579a0f4bff350b62fd836f651c7c01cfc3 64963 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsza/AACgkQYZsIBm5H
-LRlHvAwAnFiIDBzPcVdZR2JxM4Mk7RcMpFLhNovR2wXQMAvkgiqtX0StJQPVTk48
-q2/+/kMzpvUcdIAifq/Im6SBR/qUMtR59eP6oqzgfMz7yeMr38u5HV64myftSV1L
-+bQBvEJSnJV3gJEe277LgeeqoqYFz17u7ZQcqTKxwmPkhRPb224m7kZWHYvFX4TC
-Gr5E6L0pVnTwGRZFmRfMe7nAD1pE+dUaItlJn/DDFmm0M6AonAgu3Q7x/Dfxhare
-0rKtShWUsiOwaIzPhiyY4BRuauh6/A3AuD3CQ8DVe9uVD9FeNAvbKS/S+lXuQQFL
-ziNUz86efTKJZZMzvC26dCpHG0JxJhN9ULytWLgP9BU3++GaTmZftBvQe+d4Biis
-TY0tMIGCkv7FViH+o+6TeM50HkpsfOWI9MxpJNAt9aDU6C9hdYHRcqvtcthfMojv
-qRrcWIFzfLwrqh13YgUPXaCdr+bXFVUvQ5g6xd2fKKmJ9mPhCMUQlf2rtR7rBctz
-1zEHQoJ8
-=lyMZ
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmszbm8ACgkQYZsIBm5H
+LRljJQwAten1EgXAsSKHYwkKVDQF2Xm67ZJKGrUkDM7H3URZXWmkHyhJDotHglia
+brQHg/hLP/Q+dE/StOj6+qHDSsmWitPN2ePTvgcyUwmf11E2TlOosuuEiPhuVxd7
+yYUPbwO6zykon06U7eEooJfxwTFnv7LSdbnNNBWJdPOs/ZfB5gp03NuVDOVsjdT9
+Xh8aeyOnjjLkcazsT5ug70q6TMnbhKugmZZnsXZ6/zjvcvj4BJiTODclfvc/n9N0
+rm027+k8fh+qJNbeXIc59lMxa1AMwQ/hxX19LWJkHlkWSG+sqkWrJgxk/gnND/l/
+Fy2AQ2h39ONu5XOakg1aT71xMB++nZEaE9M77H9TfDK83HZRBNqPFUS1l4hTaXUB
+dxyOrqBlb7PZIVSoFLochK5bh2QSmdFdN9lgKi0J6w1mFh11HuSsMMGIsf0wJNPO
+rkNLRAxqL4QNxKbfA/KAunI09u9VOHJ0bZhejNB48fNwlKHTyJ7QClLj/thhlQFg
++qalA5DP
+=37xd
 -----END PGP SIGNATURE-----
