@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Tue, 29 Dec 2026 00:29:19 +0000
+Date: Tue, 29 Dec 2026 00:32:28 +0000
 MD5Sum:
- 4e1007675e4568a384f201ba66820097 4764 main/binary-amd64/Packages.gz
- 3d419390d1266e5d04b1a0894fb13a80 13358 main/binary-amd64/Packages
+ 9fe8bc0fe9e4fe32635bcb8de5e44535 4760 main/binary-amd64/Packages.gz
+ 5f533cb54df1759464ad913ee4153abe 13358 main/binary-amd64/Packages
 SHA256:
- 9c2f244c2bc1ba6ff65030b9c1d42bce01cb23b918c9d4e8cd9ce0f994ddb38e 4764 main/binary-amd64/Packages.gz
- b09aa7d42f00a364001ff63d9672735f798eaf1263069bd0b810154a134e8098 13358 main/binary-amd64/Packages
+ ebc69cfc66858abba5cb122e130ecfae66808516f86cf955df82db4c230e0b45 4760 main/binary-amd64/Packages.gz
+ 10ed4fc821c5062cd130ed50d3d33626ead8babe8b5eb16b5477480bb47c0887 13358 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsy/t8ACgkQYZsIBm5H
-LRkg0wv/VdNKOYw5iMFL7Av8MlGiBsYwEF+PBJW17pZYDMtVrdFxl3Pp8EhysxvH
-o531uxLFYK6b4sxRKYp+XfofNHjDbU0iKUcmrrQwifrodpOfs/ydO7ap0kXZe2Eq
-rc2PIA+D4tK9xuLhAAJQ/cJH25r19yYdSUoLdihKdh7GOTuLFK9XKQoy26PM/Ivg
-m3Dpk7qqHFuBOOhz5u7U5ud4baBgMABUF3v6OTrIMlDvOhngJFUbRadn/wxiD1tF
-cAFt2KZjwYdw7a7+CPOjEB2xLvZbaFDa0gDouB/inBQB2bjxe6GacW0fHLT1eQeC
-aUV3gl4uLaLP1NuufxsuKlevWOjUpbWvNETgoSN93T+ztvZvm1fs+mLmgoNpgXnG
-/EO+BH0/Gz7rxCLNY+u+lTehyaR/kBo8Oh1aWWgn5/sYp21lCP3Ub4zLCPg1OrPa
-j8NwNHq0pVRobCZld/wl1INPsdIJ7M2z9qfXNvBKg07755RdQJ7gDtBgz+E3BvK5
-zvNY3N04
-=Gtqi
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmsy/5wACgkQYZsIBm5H
+LRnzZgwAuIg0qYQoQVh2S76qxQfomSSfkOP/0IGJEvi3b4jQcHEU3kxZcA103alm
+MzFRcEwAkS3Hj3jiBE/BlpWWqUQDdTHxpRBydG48HYAej90BvTHpUjAOCb3BMCOI
+l65JJQXuzgsKEIBsQ8q3Pn74fkqinmGHA5HmLWorx8L9n6NsnMga5GWStTLVT/GX
+JKFG/OYp9SxNlFhHstNEoBjqxWFbHfnTUYv8vtSBdhwcFzub0eTi6o7kxaMZJhMc
+mVTU4bLHTCboBAZEDivvBRs3pfDqK5d3MbMi+i+wIDjDs/rmv4PuWIGiWdQaQqBF
+QcLo/cDZdsGVJc5jISkJTj2JOUAdkQhEAEGDJ4dVF1fw5SAlLAGSKu34XTolqgfk
+RMSt9dxFSPZ6svF5UepW4tt/+hi/ddJGRWxvKOOa17b/oLEdV3jFLtCMDdbtJjmq
+2pphZO0ID7jCuy9UOzOlz4hoYY59H7ndGS68hmh+IhJ0z8Czh3PA0FlcTsj8KrNZ
+1A/68qvM
+=RiQC
 -----END PGP SIGNATURE-----
