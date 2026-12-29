@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Tue, 29 Dec 2026 02:52:57 +0000
+Date: Tue, 29 Dec 2026 02:59:03 +0000
 MD5Sum:
- 462f905ae30c5d28b8542d3233e1c9af 4765 main/binary-amd64/Packages.gz
- 851377f730e0838dd546d0e1c96a0145 13364 main/binary-amd64/Packages
+ 5ff972608d4168dd9bb6abcb4bc21362 4763 main/binary-amd64/Packages.gz
+ 23da476628fb103e459a5c64612d1fde 13364 main/binary-amd64/Packages
 SHA256:
- d9ef4ed1d2b8819d2c1602f5a01fad848160490893bcce490f99bf90df82abf7 4765 main/binary-amd64/Packages.gz
- ca2e90af7d17a39f1c31a1f1e322b40b1ae5e92ea6ab91422bf8423013efcfe8 13364 main/binary-amd64/Packages
+ 12afd8ec2e72ab1925ced7d1fd5ce6a572185efe6e2b63c2611072c08b0b075b 4763 main/binary-amd64/Packages.gz
+ 15bb348fcf6b794737209f0c611181271c36d0029495f8900bfe38b25ca7d4df 13364 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmszIIkACgkQYZsIBm5H
-LRm8/wv/TEbNpZFGEQBkMCpw5x4GdiBxPfzCb3jJi1LIpEWk6fdbmXmjyaGlPFo1
-dJN7kplLBk9ikGE5Xbkwmd91a0P93RSTmrrshsMQm8RpTuhNqQU4j3nFD8rE7Wjk
-fLDu6A0ZMqmQrtxfiwuREYHxgTRgx5p/sWsxMAhGsZFzsBdcoA/SbZ1gAw8U0ADb
-oOtOge5RsO/30qI72AswqdspR4z4VTlIJ828J5R6EXhXryCzisU0km7bI0mT8oGi
-5eZEQAUycFabO50T03Jeqih8PAmAl6sTQnIyKntkRdNgEA9NxGi7BkNbrWTwmJyI
-ms66iQ8gJNHYcicPe7CssNKY+oNHUCX45VSHpMF87iYvG7wotSGdck3WrziXhPex
-XRABaNqF9QoFnk28ktJSoAs7XfbgPlE1hDJ9Y/EromK5S1lFqw+BNwuR7EcNN8Db
-elCoL1/RDxaWgCUsCJYQLO0Sgjpek54iLVpAm8SBD63XxIa55ra3Zka2RqOYaiZQ
-qqumQxx5
-=rzHm
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmszIfcACgkQYZsIBm5H
+LRmHTQv/byqCC/I42RBxNTbFm2RGCqXhr0ChV01GsbiyKdUIgzgfsLXK6MG0Z5mv
+vuRGS+dPV3qcuuTCu1VnP1Xuzv4QRXf0gD/uNe8/s07moy3Z67PGczncIBETqB1I
+1L9ADu6JmZkb41KcuU736I1Yp++POEWmC50rpCsM4l8eJmfs6mYLzDfTluKJotkq
+SkVwHxLTBruch4bXr8jsLkhmIQBaLlUd1E/oRf+iOk6XSRYL7/29Yr07rold0QdJ
++ClkvvECaJ1lGDl2A3Hn7hJowHxZyDrw766gJqwVM/2QPUAoilh8BaMxxgjVhY5+
+guczV4GEWTE7iKpCw/qV670m0TGYJRFPdz0qwThC7Lg27zdV3ESu+6I3wLEG/3hX
+tZtESGZsdfOK0czDert9qLL6pEuPKQvK5dNWldoesnP5fFtOm6//DluK/c7An++w
+zHSK4a7JClvHBIKasSjWCWex4rUCvT/NNprcf2PcB7PGoiUQr/azUjvXreK28Ha/
+vD+CseBb
+=3k1B
 -----END PGP SIGNATURE-----
