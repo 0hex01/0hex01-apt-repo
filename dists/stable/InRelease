@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Tue, 29 Dec 2026 03:42:54 +0000
+Date: Tue, 29 Dec 2026 03:51:01 +0000
 MD5Sum:
- b29f9a3a046b626e475833b0eac30032 4788 main/binary-amd64/Packages.gz
- 8b9e04abcfebc595ea13915cb223b4ef 13406 main/binary-amd64/Packages
+ fb7d4e3cf4acae806ef6548ae0e0fd94 4781 main/binary-amd64/Packages.gz
+ 8745988f233d93e2c3314258eecab02c 13406 main/binary-amd64/Packages
 SHA256:
- 999a59af26f1e84eda9da971e74c3f73b5f5155a5ffd37f21e59684b7caef608 4788 main/binary-amd64/Packages.gz
- 2a71f304704f603daaf8010a2e4c89aa3e9f920f12eca3238ee3068b61207cf4 13406 main/binary-amd64/Packages
+ f8c88a77076e9312f85435f94e38bc91af35af6125b1a112aa9ab76aa84b99e8 4781 main/binary-amd64/Packages.gz
+ fbffda828fe57ba5275cd7fd11fe98477c2727ccd89056a126b6c70420212024 13406 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmszLD4ACgkQYZsIBm5H
-LRmFzwv+MtXuquimliSYwFcc1nHtZXztYzaqY7TPCNwU4ruV3Ezljju4wnSI4O0E
-C58ALt6uh8ievARd4yDjlfmyj1BOTQuMwyPmA6SDxDfFsBCmo6l97pafbY5dT+6b
-LPI0gB35SXQon/Yq+g0w0ACL95cQ+KkDoGPzm0xRj1ZsqmyWl8Q7YC0lK6sPn923
-F8HtWfgIwX3pod1+iwh5xYM9jJg/XD4jSmi7HqmcUWNvmrHUaV2gLsukI1U57y6Y
-Rv85Vqy0TbLgEHtnFw5sVvCYB0pIJNBx4PXPav28htK/yCZGTzGSU13WZL79KTHa
-rNGA7ssSeT/XtAnjEwDWfupLCYGOq8OU66UNA91GQdoD/tiaszssJqa0XtgPV8Kb
-WKdsKh/0OLzs1SDKb+2e5zEg/78Ld9S3SB/CaiYTw3lKphCm9gK3b93td0kW3Uge
-eE6caaMpfS9ma+UR1vruTLarNb1w1jqoH53M9+Ar5cyL4tEACAq2yu2ar87g/Rmi
-qb96tZht
-=zsJ/
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAmszLiUACgkQYZsIBm5H
+LRnfZAwAjnnt8nu/WsmHmR0pSV/KHC2l7FhGruMPbyIqUvEsevnHhB0L5IW8E8Nw
+hKU0V974Ue2gRWabW8InhVEP1iUfOx4IU9Jod+0ZC7vpGJLVw9k6nfV7J/tKtzYk
+cNTx63nGkzI+sgw+3pI2ZqUuYKHJnNz7BZkJ2kurVzBHFFGtnTbuxMrbo9J8Jft+
+wuIfnm24cT2d6G/RHbW1QRCqwM7iM8cGAxH/UNbNhUaa2J1nV+QtmSQa1kaZsXKE
+0mC2oPACRqrAUozgRhF7M5c+TVTaVMfx+3L/d0A7p+aycSazU/OHK3K+qpxaXrFj
+E0POUqhfFib5e/FFtFH8/av6htAvXDoqkNckZGTdQbpvTR6jAnU8hPuCpHNL4+8A
+uer/xbWmIK6o1hvBWcEEU0CBSHe7nFMutW6h0lc71NHmxboaQGJA6BhMHcJ5pKas
+Y5mYrRLym+KAaotKQpz+RiZ1u/+AgP6ILKbeo+XykLlEaVmjGk6KewnY01dQ1AeY
+/6j+/A1t
+=Xw86
 -----END PGP SIGNATURE-----
