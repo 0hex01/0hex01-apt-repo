@@ -215,30 +215,30 @@ Description: Debian shortcut manager. Created by 0hex01.
  Debian shortcut manager for creating and deleting command shortcuts
 
 Package: terminal9
-Version: 3.9.31
+Version: 3.9.32
 Architecture: amd64
 Maintainer: 0hex01
 Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
 Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
-Filename: dists/stable/main/binary-amd64/terminal9_3.9.31_amd64.deb
-Size: 3173584
-MD5sum: 1d6dc9a1f2757d8bdd79d98b8110a1e1
-SHA1: 73e9f7ba72b30db8783c302f4b3bf4579cb2ebc5
-SHA256: cc006b0f720bef94cada7f28c8fa1e23150921b9ed5c5d794c1ab4c06f5e5df1
+Filename: dists/stable/main/binary-amd64/terminal9_3.9.32_amd64.deb
+Size: 3173744
+MD5sum: f598b80add6fea6abcbc8737cdc08a1e
+SHA1: f8b0d2c9db42a20d466e6cec449c3434b2014e38
+SHA256: eb3935214e1eba52196a5c20129c949f25b8fa4f41a91c8e3b489aab99959cbd
 Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
 Package: terminal9-9container-plugin
-Version: 1.7-2
+Version: 1.8-1
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.9.30), podman
-Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.7-2_amd64.deb
-Size: 255452
-MD5sum: d074ad2ac0aca72cb318a6e46d59999f
-SHA1: 0ba8e813f236e7b96d5ddeadeb1516d94d9e902b
-SHA256: b789d3c9db7449086971657323d9661281b0aa21b891b205ed59c7fb91a743ef
+Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.8-1_amd64.deb
+Size: 255636
+MD5sum: 95d1069acaeb8de040f81c048a71f96f
+SHA1: 8791b9726f78336a708120d6f9071a4106f0029a
+SHA256: 502d7aa1800d29db7d8600345d6ef1bcff6c56dc0827d36c12ead9eac62f92f1
 Section: misc
 Priority: optional
 Description: 9container distro-container panes for Terminal9 (terminal9 plugin system) Created by 0hex01.
