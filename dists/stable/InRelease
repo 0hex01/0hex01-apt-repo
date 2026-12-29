@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Tue, 29 Dec 2026 21:32:22 +0000
+Date: Tue, 29 Dec 2026 21:37:38 +0000
 MD5Sum:
- 3e577437124fe250926eeeb15f9b3242 4800 main/binary-amd64/Packages.gz
- 695d803545c7d44dfcf05fab7bdcce21 13463 main/binary-amd64/Packages
+ dc61d541c01378f69909fbe3de2c4e8a 4798 main/binary-amd64/Packages.gz
+ 9836ee34b10d12c2c0deb1d29d56d7e7 13463 main/binary-amd64/Packages
 SHA256:
- daf712fa61724065d80664406c50a53311bf7eecb1427264874ec991e958ce34 4800 main/binary-amd64/Packages.gz
- bcf232ae938be0b3e3cb58737cca5b0a7031d57e968838e269684d6df1ed58ed 13463 main/binary-amd64/Packages
+ 3f8b82c533c7dd7c714b262c4812a55cf363c7e7a76761d26f6ee15f01a02f5b 4798 main/binary-amd64/Packages.gz
+ 11beac08a57a531697c3f96d7596c0cd6cb2cd5071155c68cc8917937f1d514b 13463 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms0JuYACgkQYZsIBm5H
-LRk7KgwAou7qAxMuyJ8vqMGHGtDdTFU7Vn1hI8MX39Jrqbbdpy8/sAu6D2ls28TC
-AMKy+BElfDD6oqu3Z4ZFecJBmKzeAtFqUiWdaf9jfNLhEMtNnOWMUjVYDZfkL0O8
-sd4dDgiVS55M6conmivSzMNWl5a3+P2zjzXAupMSXVCMtb8WNjGjj4DpbEr4Xmj9
-N/iUDmVUgcNrYYh6nsLUNUftEcnMs6gt/sQyLfzUwaXt7Mo5XpUHry9jZkazMWiO
-hfq/oyDNgEqtwUj+y+FaA3cDIeBXnUS8BAWSHDXUw9NOTSkY+Dx7oMNdI3RLl4po
-vjyUTtNeGBPxnYiscmnPF7GrvffqDdezx9FsFqGC+lCTvzHelcRHWndOQ9PtwutN
-Rf9KrNsk5WbKPFdoK+zVelb/tq6LZqzWtscj+6EMEyFDmLqwdZhWNDLh72aZOEnG
-ZzD1NuNGwaybp0/yjbfgn6hVPoC3EosdQ9ulKQwOTIED0nWTc4l86jEs2buD7WOU
-+B6dNGaS
-=aANM
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms0KCIACgkQYZsIBm5H
+LRmw+QwAqNWKicg7NF2/yDR+CrGHhXCi93lkC+qnMvCxRGd9Cf7lU43Ak1uh/htV
+dqpB1k5HZCNhZh/ghJ+uQ7PfSgUHj46CqQcmFy3KpYOdwGDpeyBOy7SLiFxEbWJz
+LPxHNR+NYAxfythfzBNpcAGQ8zXk31O+oUaxpdMd/8ZKTJ5f3IE6hs74cwtUPSnW
+tCtsFEti3BO98x3HX4iuQS6fhcn+XKiqyiDNkYULCnxiGnflcOgLkhkdaLvfAxla
+gaTQAegFN1iiGZKXV5X7UopyhF8rj5Lfnu7Jv1CGMoNccOra5Hgq/W0bkzpUS1S6
+cfyCzK8jt41o8sWKq7YtOWdFDxX9d7ixitWCMruTCEDLt9Aya4tUKb0xEpsmxFIL
+Av0ZMFp/vzdwBuMLaWwmEiPxPeXoG+nF+6IJJPfXyTdcaAZv6BhRIq/IUtvViD0P
+k4m7wgcT1Bf4zMn732VwMb3Z1vCe1jiSck/EaLagcfMyo+XvZ1TcX4oXEmd85Lq+
+01tIpxUI
+=T6ff
 -----END PGP SIGNATURE-----
