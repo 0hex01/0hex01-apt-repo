@@ -244,15 +244,15 @@ Priority: optional
 Description: 9container distro-container panes for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
 Package: terminal9-9eval-plugin
-Version: 1.2.6
+Version: 1.2.7
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
-Filename: dists/stable/main/binary-amd64/terminal9-9eval-plugin_1.2.6_amd64.deb
-Size: 41120
-MD5sum: c4d77c19031c8df4b000459764f53d42
-SHA1: ad9a02a0c7da33e974af611b1aa28e4b0292c8d1
-SHA256: 9010fcd18f26127b73013e2b3343360ee2dbd920433aa06d4e6947c51ab530c1
+Filename: dists/stable/main/binary-amd64/terminal9-9eval-plugin_1.2.7_amd64.deb
+Size: 41248
+MD5sum: bab0256a34b00511a534eee8be933bd9
+SHA1: d8ca36946f9133f9138b31c1a2cf97f5a8ea25bf
+SHA256: 4f8449a6ade5300a5461fec54894de7333463b053a82e25642379628e21e6d52
 Section: misc
 Priority: optional
 Description: 9eval code-evaluation commands for Terminal9 (terminal9 plugin system) Created by 0hex01.
