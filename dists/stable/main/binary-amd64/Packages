@@ -1338,10 +1338,10 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.1)
 Filename: dists/stable/main/binary-amd64/terminal9-kodachi-plugin_1.7_amd64.deb
-Size: 19996
-MD5sum: 97306829513e54f10e0066c193c2df14
-SHA1: cfc6b96f6e1dcd4a0b0a031869cf565eb97c1680
-SHA256: b4cb2561a5c9b28b48d6fb3b3cd1cc43438ed25a3fb71edb91b55e7503802ed2
+Size: 20064
+MD5sum: 528b566db16d7b32fd417257e0bbd4f6
+SHA1: a6e16985e2c32ff60341f2291802b5889861af5e
+SHA256: 79e1cf628c3df13bda54f8346e3e5e71fbb82084c7e34122867a334c25d424c9
 Section: misc
 Priority: optional
 Description: 9vm Kodachi VM appliance plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
