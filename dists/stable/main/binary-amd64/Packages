@@ -268,10 +268,10 @@ Conflicts: terminal9-script-tester-plugin
 Replaces: terminal9-script-tester-plugin
 Provides: terminal9-script-tester-plugin
 Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.7.8_amd64.deb
-Size: 312420
-MD5sum: b3f8da9023699fc5eedd2625416c6c6f
-SHA1: 69600eb745da63c4235c7b0045fb4ba8fbf78f1b
-SHA256: fcf02ff0fa59db59b2f0a5aa7241020d44fb50c8071899c35d7fd067ac19613c
+Size: 312544
+MD5sum: 2e09ca125b3202a6475ce20227c69f0e
+SHA1: bdf1ad3862caa046250634e233b032c73b95e794
+SHA256: 55f85f6a700a3d63d3bb4bfe1baaaff2ece9320addcbc66af3377fa1f73474fc
 Section: misc
 Priority: optional
 Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
