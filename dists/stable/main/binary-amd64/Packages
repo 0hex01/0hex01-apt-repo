@@ -470,16 +470,16 @@ Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
 Package: terminal9
-Version: 3.9.21
+Version: 3.9.22
 Architecture: amd64
 Maintainer: 0hex01
-Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
-Suggests: passt, genisoimage, python3-netfilterqueue
-Filename: dists/stable/main/binary-amd64/terminal9_3.9.21_amd64.deb
-Size: 2420604
-MD5sum: 04db1e71cbef6dd168d257f5cf7bfafa
-SHA1: ee102bfb4e4d7c399a4ec54bfc443a9a0d7e087b
-SHA256: e9a84a10d483860d9492790060cf1852b5912f8aa6bf36fc910531d355ae39c1
+Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
+Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
+Filename: dists/stable/main/binary-amd64/terminal9_3.9.22_amd64.deb
+Size: 2998316
+MD5sum: 424136789f19df2d74c4ed4ddc13f0f6
+SHA1: 109af4d94b00396798278ca2d9393ed8a15d6bb9
+SHA256: c49efae1b4167a91288ca525bec5cffbb27266013d2b73e6843d9b6c9e498186
 Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
