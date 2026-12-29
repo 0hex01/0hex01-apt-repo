@@ -515,6 +515,21 @@ Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
 Package: terminal9
+Version: 3.9.25
+Architecture: amd64
+Maintainer: 0hex01
+Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
+Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
+Filename: dists/stable/main/binary-amd64/terminal9_3.9.25_amd64.deb
+Size: 2998868
+MD5sum: 5979eea192e46a099b8a7577f5fc29b4
+SHA1: 390d22322e448bccb9a67def62c063c9f599ff52
+SHA256: a0ede017ee7024cd1f38c9c808c573ebd7cc198afcb8ab2a8629b7904bf91c56
+Section: x11
+Priority: optional
+Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
+
+Package: terminal9
 Version: 3.9.4
 Architecture: amd64
 Maintainer: 0hex01
@@ -1322,6 +1337,20 @@ Size: 613832
 MD5sum: e61283bef7e7c33143e34bab4b7693c5
 SHA1: d21159563b046d0a1809a326b977587452d791cc
 SHA256: 4c6b3620b773f26f7606ecc7222bfa9fddc623878c0692b1e9d9d3d99fc0059c
+Section: misc
+Priority: optional
+Description: PuTTY SSH/Telnet session plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
+
+Package: terminal9-putty-plugin
+Version: 1.12
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.1)
+Filename: dists/stable/main/binary-amd64/terminal9-putty-plugin_1.12_amd64.deb
+Size: 613620
+MD5sum: cd65db9dda5948237b22a808e8f057fc
+SHA1: bd1acbcdcc2f99b41a274cedc60d6d5fb8d71b7f
+SHA256: b3c6cf3053981dac8142e30201b26bdf8a9f153bb825ec5673da7031b251a148
 Section: misc
 Priority: optional
 Description: PuTTY SSH/Telnet session plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
