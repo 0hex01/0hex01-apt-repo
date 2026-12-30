@@ -230,15 +230,15 @@ Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
 Package: terminal9-9container-plugin
-Version: 1.14-1
+Version: 1.15-1
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.9.30), podman
-Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.14-1_amd64.deb
-Size: 256396
-MD5sum: 9c206b733c8cb25dc1530c6b746212d4
-SHA1: 2c9fe7482ec6a7460ff4fe7f4619db915aa6dc47
-SHA256: 783bd859ca029d9946f73aa968d26c24e79249aab1ea00654cc512fecd2fd0b6
+Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.15-1_amd64.deb
+Size: 256172
+MD5sum: 3c07a1e9370d8d130b2858a72c925a19
+SHA1: 1bd963b0ed0b13996286b0e51c1d89ee802a212b
+SHA256: 5de1735db659104be7710a217c49537c810d72fd73766922761fd2466445c9fc
 Section: misc
 Priority: optional
 Description: 9container distro-container panes for Terminal9 (terminal9 plugin system) Created by 0hex01.
