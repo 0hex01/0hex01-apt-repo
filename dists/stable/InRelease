@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Wed, 30 Dec 2026 03:55:17 +0000
+Date: Wed, 30 Dec 2026 03:59:14 +0000
 MD5Sum:
- 3f522ceff56f1f430def3678293e62c1 4795 main/binary-amd64/Packages.gz
- 07451dad8ff153e1448bf5734d3d83e2 13463 main/binary-amd64/Packages
+ 2409e883c728422dd28e8aeca16027d9 4798 main/binary-amd64/Packages.gz
+ 600ba93c9cd89908d9cabc4dbea42021 13463 main/binary-amd64/Packages
 SHA256:
- 77dd9011850a8e130bf3851ef929255a4eff0a00e6715123b41d06213cfa64b1 4795 main/binary-amd64/Packages.gz
- f1ae69e6fb32f90b4bd3a70a72bba7199f41237209f33ef3f8e75432c66e36f6 13463 main/binary-amd64/Packages
+ 5e688c92532e0bffefcda8577d90bf88a8eee0d37b53f1d16964f3d2546f876f 4798 main/binary-amd64/Packages.gz
+ 43a4ef76ac0d32d2f04a0e0e68a5550a6e6e20087a04db02f4a74c1d31178952 13463 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms0gKUACgkQYZsIBm5H
-LRlPFQv/f3ildMV5iNh3FxHHDT6DklJMUUGsEIJ4lSbNXT56Ol0HLpnJ0WdDAhg0
-gA5E/H0KjyxoWF+F1UZEyrNeG6uDNp84+YQwrKBIlzmP/oUuRhPbKfCTjLiSxkMt
-HnhqYR3OnAQUab2Xh9pjyiV0I8AMp3SLKVsfonP6Fgme9ScRVD+Tf+g1+S1KHpK9
-FFUaALd9mx9W+gbU+1iF3yk0U350U06G9UR3Lrv+qgw4LsV2GLjzHkGmBAq2j6qE
-pXq8u0znSmwD5pV1BtYj8tSzlctDT1FL5QwshE/7hFpWAaJ44hEYZ/ViJNrmHkLn
-uEjrJYw9SwC0XbIetuDKok3FdZ/v+pL4H3jX1dEKS3N9IMOnuLeLRMjTQ3HDScvg
-5aSkMa6XrJHQUoCcItVy+wZmY7DqE6UEexy1mMJnoKUYnPoMmGxqoASkNYQ4bBKa
-m1rrWvRpaTMjENharlYZLARtAoKiXLq98kQPkYajrE+9YqhuGifmgT4nTko6Pnxl
-zb8LuYlb
-=W+2U
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms0gZIACgkQYZsIBm5H
+LRmxXAv/Y7hRRTkRJ+DHlRvTFu2mrY4Ni003c9bGI6ysmKG3GtAnElMR52b/EvKN
+/v7infB3x/XL9N80Iepb0hi03qCIl6ZtG/V0d4M4soPkxr02R7rddsudV4Hkytlh
+YSCnf7mmhXT1O9sqDtwJF7ysx5pnp3UKWOBKti9/iHyzxAtzn6u5nNuCkpqH3gR2
+R0I2ZI/ps9MHKe0AX2uKirgXfNEiJyA77INUgBlJwX5mElJIaY9HEr5mE9sydU+o
+2G8xpXGT14rfkRtdlaCQ8O3slRR5bc0zG/s0aTz1xZ49k9gZrBofiWsxLoJE2w74
+22tP3oT/gEt6b3yEARcb2FMcjzrUWRf8v61JTe+pNyjseU7fJkgKNzkXOJR5mehr
+89+qjoGUg3X9dXQCSKDPGicqc/5nfnpCkbVIjBcPy/OscqFHAsCvSMSWYHyu8ha/
+4C43TCgdqMBbj8uhAOeDiBdx+vtYgkmvt8N0LY5mLRdrWXpjL0dQbpA+c4zWu+94
+M7ZnaXQy
+=wvog
 -----END PGP SIGNATURE-----
