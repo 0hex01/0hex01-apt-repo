@@ -215,30 +215,30 @@ Description: Debian shortcut manager. Created by 0hex01.
  Debian shortcut manager for creating and deleting command shortcuts
 
 Package: terminal9
-Version: 3.9.32
+Version: 3.9.33
 Architecture: amd64
 Maintainer: 0hex01
 Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
 Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
-Filename: dists/stable/main/binary-amd64/terminal9_3.9.32_amd64.deb
-Size: 3174504
-MD5sum: eb849138da4ffba1caf99d09d4cc3bcc
-SHA1: f158b7988cc5830cbf0dbfe54516d830917a09bc
-SHA256: 589ab3abda8249fff6225a7d93f96c188bb7f82fc8bf2b5eb6166839abb934b6
+Filename: dists/stable/main/binary-amd64/terminal9_3.9.33_amd64.deb
+Size: 3174376
+MD5sum: 29f1c8aa0145834a50b98e113d18b1a7
+SHA1: eb354ce0adbe0b99933d5c5e0380d078bf08ac62
+SHA256: 637c6aabbef4f6145e13df870ed011e3c642ee8ffc3d9353e13aa0400a5e1c45
 Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
 Package: terminal9-9container-plugin
-Version: 1.15-1
+Version: 1.16-1
 Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.9.30), podman
-Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.15-1_amd64.deb
-Size: 256172
-MD5sum: 3c07a1e9370d8d130b2858a72c925a19
-SHA1: 1bd963b0ed0b13996286b0e51c1d89ee802a212b
-SHA256: 5de1735db659104be7710a217c49537c810d72fd73766922761fd2466445c9fc
+Filename: dists/stable/main/binary-amd64/terminal9-9container-plugin_1.16-1_amd64.deb
+Size: 257188
+MD5sum: d97c6441c2cf2958fd598f779686a353
+SHA1: 78649a6d9ff799b853a1482370924c8074b473f7
+SHA256: 4ffe6bbb2896bec6ce7ff3fc94bb8bd5a2a3932c8462ad98a083a0598eadb146
 Section: misc
 Priority: optional
 Description: 9container distro-container panes for Terminal9 (terminal9 plugin system) Created by 0hex01.
