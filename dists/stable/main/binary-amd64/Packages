@@ -112,11 +112,12 @@ Version: 2.0
 Architecture: all
 Maintainer: Michael McClure <0hex01@users.noreply.github.com>
 Depends: python3
+Replaces: aa-explain
 Filename: dists/stable/main/binary-amd64/logtalk_2.0_all.deb
-Size: 22032
-MD5sum: 95ac5bb1f5d823910e344dac878d3ceb
-SHA1: 6c441de2c6ad88c3af081113c700cbfb6515a6f5
-SHA256: babaa40da48cbef9dd0751ee6b67cd2671f626a7963da7f8cbc8a4d86cfb4b8a
+Size: 22044
+MD5sum: dd1050198fa23672fd8ca1c9fefb3b87
+SHA1: 2717426305b05d9bb62be398e920aae711f4acd6
+SHA256: ce4e5831cc2ac97d837888559543ea84f5fe2e9170aeb94dd9ee4d6b4c012f9e
 Section: admin
 Priority: optional
 Description: translate log lines into plain English
