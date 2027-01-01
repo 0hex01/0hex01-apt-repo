@@ -276,6 +276,20 @@ Section: misc
 Priority: optional
 Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
 
+Package: terminal9-9notepad-plugin
+Version: 1.0-1
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.9.30)
+Filename: dists/stable/main/binary-amd64/terminal9-9notepad-plugin_1.0-1_amd64.deb
+Size: 34632
+MD5sum: d89f6c9fb106fc136bdccd7cead3f1a8
+SHA1: 514ee9c60ca4ebad735f2de1179436c4ed4b79d2
+SHA256: 9ecd33fde6bc90cd9b107c410373c118d7285021f5d44db25817f8aea7f41551
+Section: misc
+Priority: optional
+Description: Text-editor window for Terminal9 — pane on top, editor below. Created by 0hex01.
+
 Package: terminal9-clientweb-plugin
 Version: 2.16-3
 Architecture: amd64
