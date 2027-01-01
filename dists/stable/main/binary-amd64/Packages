@@ -75,6 +75,24 @@ Description: translate AppArmor log lines into plain English
  layman's terms — what program tried what, and whether AppArmor
  blocked it, plus a grouped summary.
 
+Package: aa-explain
+Version: 2.0
+Architecture: all
+Maintainer: Michael McClure <0hex01@users.noreply.github.com>
+Depends: python3
+Filename: dists/stable/main/binary-amd64/aa-explain_2.0_all.deb
+Size: 9704
+MD5sum: 4232b89a1985d4c1b23d5cd8d4aea06d
+SHA1: 1ca234a0dd7a9071382130ce3ab581684d78cf0c
+SHA256: c21689043c9cabddccbcd995f7723a07df87a7ffb717c828d0c8fdd29100bb4a
+Section: admin
+Priority: optional
+Description: translate log lines into plain English
+ Reads log lines from files, stdin, journalctl,
+ dmesg, or /var/log/audit/audit.log and explains each one in
+ layman's terms — what program tried what, and whether AppArmor
+ blocked it, plus a grouped summary.
+
 Package: conky-fix-kodachi
 Version: 1.0.1
 Architecture: all
