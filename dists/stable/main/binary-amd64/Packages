@@ -21,78 +21,6 @@ Description: Firewall. Created by 0hex01
   - Profile management
   - VPN-compatible
 
-Package: aa-explain
-Version: 1.0
-Architecture: all
-Maintainer: Michael McClure <0hex01@users.noreply.github.com>
-Depends: python3
-Filename: dists/stable/main/binary-amd64/aa-explain_1.0_all.deb
-Size: 5436
-MD5sum: 3830f3a589743ece2a008021b2bfa1d4
-SHA1: 0726f441f10602cc97136d282dda3bee509342de
-SHA256: 18484addab7c1779fdb43b3f47561c33d9e4fe71f2a493ba756588c82f675a06
-Section: admin
-Priority: optional
-Description: translate AppArmor log lines into plain English
- Reads AppArmor audit/DENIED lines from files, stdin, journalctl,
- dmesg, or /var/log/audit/audit.log and explains each one in
- layman's terms — what program tried what, and whether AppArmor
- blocked it, plus a grouped summary.
-
-Package: aa-explain
-Version: 1.1
-Architecture: all
-Maintainer: Michael McClure <0hex01@users.noreply.github.com>
-Depends: python3
-Filename: dists/stable/main/binary-amd64/aa-explain_1.1_all.deb
-Size: 6656
-MD5sum: a4d3142f0e63e424c5b7d95f82f17a8c
-SHA1: a818024e59c4360043450993b3f68eff4ff24e33
-SHA256: 16d2f3e62a8200bdd93f9614468f1202dd55e6e847da2f228ceefa7ffabbd2b4
-Section: admin
-Priority: optional
-Description: translate AppArmor log lines into plain English
- Reads AppArmor audit/DENIED lines from files, stdin, journalctl,
- dmesg, or /var/log/audit/audit.log and explains each one in
- layman's terms — what program tried what, and whether AppArmor
- blocked it, plus a grouped summary.
-
-Package: aa-explain
-Version: 1.2
-Architecture: all
-Maintainer: Michael McClure <0hex01@users.noreply.github.com>
-Depends: python3
-Filename: dists/stable/main/binary-amd64/aa-explain_1.2_all.deb
-Size: 7284
-MD5sum: 1c934c86a9a6d39c6e75b13545272054
-SHA1: e7301fd5aa311ebb8cb6b5f4d73a3dbf6e406f0f
-SHA256: b1f5c393e9384bf39f5d6f7442ed132ed4588db0a91d6fa20f7c5c13edb9f988
-Section: admin
-Priority: optional
-Description: translate AppArmor log lines into plain English
- Reads AppArmor audit/DENIED lines from files, stdin, journalctl,
- dmesg, or /var/log/audit/audit.log and explains each one in
- layman's terms — what program tried what, and whether AppArmor
- blocked it, plus a grouped summary.
-
-Package: aa-explain
-Version: 2.0
-Architecture: all
-Maintainer: Michael McClure <0hex01@users.noreply.github.com>
-Depends: python3
-Filename: dists/stable/main/binary-amd64/aa-explain_2.0_all.deb
-Size: 21896
-MD5sum: 4a4d240913b255863f6f73a1f859bc52
-SHA1: 4f74f80a9e18773993bff9da054832158c6e6e46
-SHA256: 87c987b15348a60177d616131c3e3c1f42958e1bd7ec0a2f0c7eeec63441da13
-Section: admin
-Priority: optional
-Description: translate log lines into plain English
- Reads log lines from files, stdin, journalctl,
- dmesg, or /var/log/audit/audit.log and explains each one in
- layman's terms — what program tried what, and whether AppArmor
- blocked it, plus a grouped summary.
-
 Package: conky-fix-kodachi
 Version: 1.0.1
 Architecture: all
@@ -178,6 +106,26 @@ SHA256: 838957e4a5a3f2672dcb04ef83a56e42271bfa35f43ac3d854895b9b7512aa8d
 Section: x11
 Priority: optional
 Description: kuchikopi green themed conky for debian. use start, stop, or persist + kuchikopi to use. Created by 0hex01.
+
+Package: logtalk
+Version: 2.0
+Architecture: all
+Maintainer: Michael McClure <0hex01@users.noreply.github.com>
+Depends: python3
+Filename: dists/stable/main/binary-amd64/logtalk_2.0_all.deb
+Size: 22032
+MD5sum: 95ac5bb1f5d823910e344dac878d3ceb
+SHA1: 6c441de2c6ad88c3af081113c700cbfb6515a6f5
+SHA256: babaa40da48cbef9dd0751ee6b67cd2671f626a7963da7f8cbc8a4d86cfb4b8a
+Section: admin
+Priority: optional
+Description: translate log lines into plain English
+ Reads log lines from files, stdin, journalctl,
+ dmesg, or /var/log/audit/audit.log and explains each one in
+ layman's terms — what program tried what, and whether AppArmor
+ blocked it, plus a grouped summary. Optionally uses a local
+ or remote LLM (--ai) for the translations. Installs an
+ aa-explain symlink for backwards compatibility.
 
 Package: nvidia615
 Version: 1.0.0
