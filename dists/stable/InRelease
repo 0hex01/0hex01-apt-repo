@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Fri, 01 Jan 2027 20:45:38 +0000
+Date: Fri, 01 Jan 2027 20:48:59 +0000
 MD5Sum:
- 1c2c0349ba76ce9adb38ef7768a6df35 23686 main/binary-amd64/Packages
- 1fde3ca9208a0dcbcdad4212477a71dd 6766 main/binary-amd64/Packages.gz
+ 562f50fb39c3042117a75f156c7818db 23686 main/binary-amd64/Packages
+ b1a03413640ab7bab2c7c2e7f9f11c76 6767 main/binary-amd64/Packages.gz
 SHA256:
- 50a2206b2f76decd94de3bed34ba7a69ad0b2987eabac0ec9f808161839c5196 23686 main/binary-amd64/Packages
- c08c320f97832f3f93263d08be64f3e1018c9e36a4638543c95d9a005fa2970f 6766 main/binary-amd64/Packages.gz
+ aa7b4cca44747c7bbd716aa81e521a569de8d4a5b032159594dce9643bec5989 23686 main/binary-amd64/Packages
+ 3e1023517c4fa508aefb9252a078aba1d763f3f3a0472ca28505246d47d0736a 6767 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4EHIACgkQYZsIBm5H
-LRmFPQwAkopl/wFUEUmV1IRAWSrsyeVGvXt8OnZ1vC/dDlvMeGvUfRlwZ9v0TRSL
-56QLiatc9zVA7bMgziwccCfBynLu8xelKLuYGOkf4j1XKVMINc61Bu3AYOjlGKWw
-QdVcjzgSB4NQi71kH6ZIejqOa97orV3elbfhIXpj7gQzd9bpgnlkxaxCzgEZVmeO
-t1p4r6QzYDiVrRlBV+X5a3bEFf+wB1FJnGunaCARK6Yc101t6CZ/ieed3nvIKd9X
-j1zI/PyybshRSjzQNbLk55970t+T5k/1giskUbHNJDvjP3bamwOqT7Go3j2Ux78I
-jfoxgEwqxtJgG9CTjTwoPAhLXHTinu0jC1sRkWLrRBkBdiLcu/FM5/cm5wZkgXSn
-14t4YcmB7NC5Xqw+0NrgteeAN5PyCbZvHdJTkUxByO/nrjH/bnO7OepfSa8Ik6JF
-nAjffBwWpkJUsNt8q6qJ/Zcl27JdVXYOSM67a08wo7pdeER3eEVTiKghXdoNacIy
-TtLxBYMV
-=ylUp
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4ETsACgkQYZsIBm5H
+LRm4Nwv+NQUiI8RF1xqCSDdeJIhJLpuWAG5QAJWLXvfokhAjJ3+2d/8M13ZcdOKD
+i93wHTlHgMaD4nKbG70XXL4hyg/J8BJG+EoD7z4u3DChzFgcs621vZ+AgFEB0fAR
+NWCIobA2agcm0k0WnMa8L6Yk8XYTNe8TPfhzLdpMdV92OrZ3Unsy+dXHH8mDvWYN
+kjsPJe3pM8pa8bhmfL25OhpebA2e7g3M8XQasEPZ1WDfyEVENYoO8xqMcUujERRI
+urilue8CKPfriFFxjPQxqBhTgTG9YiiQKQdgeiacZ3HHrH3ZeXoiQJUxJkqYH2oo
+arOW5efzLh66PslCJ1C8jJCSsvOclGEMzpH5qH0rcWToOobXy80NU25Zj6BjQGcJ
+8+cJUL2wJuQRtN+wxJqnG+BZwcOH3W1Y0ROxilWq5QloI//mohgo/fJSs3S+/C24
+++UXfyT4ydT8A0h89dJNM44BpadiRfLL7ZiGN5iDByFWR6280qUatGTkkyMPmWKf
+HeF0pwRo
+=VICY
 -----END PGP SIGNATURE-----
