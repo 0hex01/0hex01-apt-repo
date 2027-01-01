@@ -236,10 +236,25 @@ Maintainer: 0hex01
 Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
 Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
 Filename: dists/stable/main/binary-amd64/terminal9_3.9.37_amd64.deb
-Size: 3165468
-MD5sum: 5065c449c227f6784a929f0be8e0afdc
-SHA1: d3cb4bf2b68e1bb7ade69489852873e92688a6f1
-SHA256: e4657dcd7d67beef22808ccef05a2d08e6cd80465a55bf9a68138c1cb8f806fe
+Size: 3165628
+MD5sum: 523f7bad7b48484a21c4ee108f1ab713
+SHA1: c411a696105a07ba02a717ef5b531201d7098b51
+SHA256: 722e60d56493e9e2468caeeae548bfdaf62e48aafd9ff6cb95db9d05cfb046a9
+Section: x11
+Priority: optional
+Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
+
+Package: terminal9
+Version: 3.9.38
+Architecture: amd64
+Maintainer: 0hex01
+Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
+Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
+Filename: dists/stable/main/binary-amd64/terminal9_3.9.38_amd64.deb
+Size: 3173152
+MD5sum: 0d93ed048926adc12ef4e88056dd7754
+SHA1: a6c519353f963956e62015ff403d70852ed6bc6c
+SHA256: 2fe865b1098cc0bca7c3c9a5d965f497f73b099bbb049cf5acf7b3075c8b1bad
 Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
