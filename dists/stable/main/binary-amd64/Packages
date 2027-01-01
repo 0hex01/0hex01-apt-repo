@@ -63,10 +63,10 @@ Architecture: all
 Maintainer: Michael McClure <0hex01@users.noreply.github.com>
 Depends: python3
 Filename: dists/stable/main/binary-amd64/aa-explain_1.2_all.deb
-Size: 7012
-MD5sum: b44955fff418270a3b2fec12a8adc603
-SHA1: 3b76446b38e37d5a861a67c4aa5a07dc254d1136
-SHA256: afed27bf306bc7bb98564833a73eced3408f8dcc60e3a1f9b404d6c0e8a4634d
+Size: 7040
+MD5sum: ecec23c1be8830bbd96b2bc583488b14
+SHA1: afa4be9a754dda0fdcec748a5a3250a6b2c6bd44
+SHA256: 31308558291357d285ebf9352c53e3068acef32c5a6a37ab322339104482672a
 Section: admin
 Priority: optional
 Description: translate AppArmor log lines into plain English
