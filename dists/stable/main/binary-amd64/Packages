@@ -282,10 +282,10 @@ Architecture: amd64
 Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.9.30)
 Filename: dists/stable/main/binary-amd64/terminal9-9notepad-plugin_1.0-1_amd64.deb
-Size: 40668
-MD5sum: 1b662735af0590c7f01b4a9fabc0f109
-SHA1: dd8834e7dc3d402a6899ec2c3b0e01767dbf9993
-SHA256: a38a918f81cbeac30c6bdd23544ff368d8e8f9f5ffd29df0558545e772554adf
+Size: 41492
+MD5sum: 82e415e71dd3e54abf974d5c3620d2e0
+SHA1: 6c6199e5bec94036130d3965f616acedbbb22fba
+SHA256: 82b93f22ad09c51042268c80c8a36188b25c88f3a24e0f03ef9f3c2c513ca56b
 Section: misc
 Priority: optional
 Description: Text-editor window for Terminal9 — pane on top, editor below. Created by 0hex01.
