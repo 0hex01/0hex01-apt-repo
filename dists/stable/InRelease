@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Fri, 01 Jan 2027 19:36:17 +0000
+Date: Fri, 01 Jan 2027 19:36:50 +0000
 MD5Sum:
- 249b632d15774fc588a90175b0634cb7 23020 main/binary-amd64/Packages
- 23228d06a32c905dde102050582a4479 6651 main/binary-amd64/Packages.gz
+ 355726d784de271e02fe9f1908dbfd62 23020 main/binary-amd64/Packages
+ fec48bc222bb536f9451d26edc49a320 6658 main/binary-amd64/Packages.gz
 SHA256:
- 6c24ef58c0a16507ef41feca596c43139ea06fae190ff027661fc9db01c02cb9 23020 main/binary-amd64/Packages
- a10b283d069ded2cd216e7de78645de3706ae3625ad32b941fe72c2f46c1317a 6651 main/binary-amd64/Packages.gz
+ 150ea11c2c83abd1fdbaeba6869703b31855f8286dcdc374c47a67651a3ea4dc 23020 main/binary-amd64/Packages
+ 12a76cfcf0cc85e266c5a4865a80a93df4d2be17d2da301bdc8192cf838dc58c 6658 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4ADEACgkQYZsIBm5H
-LRmqgAv/WMHu4dY3iKaIkRRA+oiQuC/1GghQFVejZ8aIx69ukrwrsIaVp/aKWIBA
-R0OSmmYx5JB1VXfKVCGBr4nzEI5dIPmX5OOeSELUXOCNN+Bgf9wae1hjz4RAroFl
-rk+Chl7GMCdVirtBND/ldI53ZlwKJ2rjf6Os5idh7Lh7z+86aZy8/r9uyFNPusKP
-ca31DVTiIfEWnTjxXQh7od3OUiQMdcpVOkel7C6lr2pYhtAvoQt2pO8PmC8BfViI
-kB+BGjgf6APRsp05V0pXIS5KpMuYwIw+GjitnvwigOQIjxvs09nRTw9HCjASiNkH
-1A2ugrhY/jZrWin46veMg4KqzExMbjI5e9C1dppdD4Kbvy1zI9xc5Ji6qx2KdDGe
-+Zy40zVrOdhqRM1P9H3+J/DbdsQoXTau4+IcVk6fiUGvkInRoZnpQV1e8S3f5p6q
-JPNS8+Z87LMfWm1+wqvtUBE+7zNgQkDbiFGdxf6iliTnqM/gDwIEA81Z14VLO8zd
-ZbjIyM+R
-=f+6H
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4AFIACgkQYZsIBm5H
+LRmquwv+NyHG5cOENxin9YlXYRkF8KhIPxNTYduS+75jGmp0YGL27VL5ag6HO4Iz
+i5kRNCMS5gyWyRGfW1vpxdXXXle1kZ/xLxHaadE+EMYatQIy1hEg9VcrXX2zq9Pb
+wGV/Fa4JXLIyLNtUb6q4L4pKiqdOw5IBiWk+xkhWsCOBo6upfNbB61ZrLFeuQTYj
+YK438V9XgKzsDNlAa1ljNvw/33sbBTG8kLCzHOHw5VRoxok3aDVybRSzb1Yw+x9P
+t67pv8qunG4BmGD0f51CtjD++HdoUhwGHUsWlKX1bVxleQIv1OeS+8AhCe1fe7WT
+OqYbQsLEEKj47XSJQlZlgdH6+Sbr7Nk+AmMdEyJ/WVHk0MUdc+jzW47tI6jQt1ec
+8KgTVdHYTFS9YFmruu0LM1YhVSuqOTNlYWwbOlxSGXLIaEZvu3KY26ul2CG/t3xG
+HMyTZc7n2eCUe89RcObNBYfBOyKWBUMdUrre4/CfcJm5wcv5ebATAsXlN6DT6Mze
+MyzJgoUY
+=+xkW
 -----END PGP SIGNATURE-----
