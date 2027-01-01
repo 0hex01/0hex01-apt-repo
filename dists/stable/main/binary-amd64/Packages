@@ -81,10 +81,10 @@ Architecture: all
 Maintainer: Michael McClure <0hex01@users.noreply.github.com>
 Depends: python3
 Filename: dists/stable/main/binary-amd64/aa-explain_2.0_all.deb
-Size: 19252
-MD5sum: 32141f1ea16807041f51d05c0b574413
-SHA1: 359585468c7187cbe8d77f1e099227d6a6b07958
-SHA256: 3a0f1d1d09f0a5c5db88cfa3543fadbba76df0972413d79d3f051172c973c2c5
+Size: 20120
+MD5sum: 1a5113ec3295cae7f06ba154e9c28474
+SHA1: 186eb347dbd233c6acb48fa65591b5a8bcd6abb7
+SHA256: 4cb99f0c39b846f35d3d1caeea3885459ff6bd65bc9c69b7e0faa1d432586653
 Section: admin
 Priority: optional
 Description: translate log lines into plain English
