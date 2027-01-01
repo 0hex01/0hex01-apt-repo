@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Fri, 01 Jan 2027 19:50:59 +0000
+Date: Fri, 01 Jan 2027 19:52:48 +0000
 MD5Sum:
- 268a35dfd2d2d867467ff1dc1eb3cf3e 23686 main/binary-amd64/Packages
- 1e7ee21bac7a536b64abdb7499883ea2 6773 main/binary-amd64/Packages.gz
+ 53ada1bf8ef544777fce2fd8261f1aeb 23686 main/binary-amd64/Packages
+ b612d4cab985967f1fd0eebbc643a9c9 6769 main/binary-amd64/Packages.gz
 SHA256:
- 43e7e33c9f43dd113b9715fc23048f6283e75e30e25cc5cc33ca42695137a8ca 23686 main/binary-amd64/Packages
- d88d8994852929a64667c4ebf50fe87144e3491bc38186444d39e0766eef72a9 6773 main/binary-amd64/Packages.gz
+ 3f45bb26e4979a4f76680b0ae0b934402d1f4ce2a8880671a7f3f01abcaef79c 23686 main/binary-amd64/Packages
+ 2afff827995237564bbbe1f8dbfb4b2d42350d91c9bb5f932e629be6a04ee203 6769 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4A6MACgkQYZsIBm5H
-LRl4Swv+L4vUxqERyZSi/L3kRr5MCZytydT8EKlYf02I7jxaYmEEvc08pmhfGaII
-+63GKqgvwd8hjMEgHBZKZcLMG327Teuwp50xM0N808KaOxxHjj88xp/LRq+vHn5v
-gHWS3AZLFUscT6dr3uU/DowiA+THT+nEkqlrm6xDE2uq+TuSYFj5N/805oZYEnzs
-0HGFXEnYCFsmu64I/qaEi+AbYC25zIoNnZV6HofiIhZL9zjFM4YbsyDNn6R9BUub
-iAcbYNWrOix5hvXk+tAW11CeEzQB/QuAi7BCNRece1N1r7WD3VmuVbAJTrBiKo4q
-GNttyaCRHSePs5K+6yF25zdNnQrHQDslAhOZEmYknXeU3vbMtjTZHorkP7IE4c1j
-oSk4mE3BnPbtxk7YNqk6I2YSrOep4Tr2I98r0/8wJhLrIKzxm29h0Hv0NVXVPbX1
-oSCI6stNxOTSsolyRUbjVhjlznN2cwxLXTJHUEMiY+8jAbIPfZYB+7iCNRj76SSP
-f1IpBJ57
-=WivI
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4BBAACgkQYZsIBm5H
+LRnBlQwAkjhPsJkR69SjcoQGPhgMr5o8bbcvc8qq3fUG5ztN0R70GYOddS3aq77L
+5VWQyRYnji6cXzR2xTBp+I7Qg9yomELdqYKQ2IfSmftxz5GGu6q4vF+smsKVSolc
+CD6w6/36TJYQR2YDgsMTd/NqLPAe2+s+mdRLgfLneUG3UmBCKBaQTCsuLi4qvwwO
+NDXtflWCsNhkrz95xKCdr4NuLXvUv9MMVRRNWSDLaa6I63G01dIlqeaL0j4ywbow
+pURT/b9Q1fF80+8RgxtLyP4QZAPzU0CVm/KhNOnpYgFYZHjEojzp3W+3ocNOIlqe
+tydXZjv2J0gT3v7odGapOj1dWywb5uNDqZUj6St4vmWU8LX61gQMcF0DqTfse6mS
+UirdKmdYhvnBwmU23i3vQm+CciOmaYXEJmcmVvoBaBdTqC2+gYLktD6gcYxcUxXb
+yqCw2e4RonaqSRfUpr7uEQUjAH931zPJuUTHRURKDEE9cVIc66N2h1qnIpFSdReK
+Y3utSVQS
+=moIs
 -----END PGP SIGNATURE-----
