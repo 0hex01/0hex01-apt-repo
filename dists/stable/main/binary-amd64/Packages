@@ -302,10 +302,10 @@ Maintainer: 0hex01
 Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
 Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
 Filename: dists/stable/main/binary-amd64/terminal9_3.9.39_amd64.deb
-Size: 3226636
-MD5sum: 56c1b53f636bc3d5337778d4f0e541cf
-SHA1: 27624562ad042db41c9ccbed4c181341402c362e
-SHA256: fa047be042c6e20088ed7064ff6ae8d13d106189457f5cd87d39041064c852bd
+Size: 3227960
+MD5sum: e7caf03f0f55b56b9c28a5560d25ff43
+SHA1: a5d427625a9029298c6d19b6f817b225dafb25cb
+SHA256: 7305411bad72227e586c24fee6c137d0cb79639a0e6bd51b30f0d1e78c642873
 Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
