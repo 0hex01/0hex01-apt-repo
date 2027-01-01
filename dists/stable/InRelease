@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Fri, 01 Jan 2027 19:49:46 +0000
+Date: Fri, 01 Jan 2027 19:50:59 +0000
 MD5Sum:
- 2d0543c34f8ece8b1122ecc21e44ec38 23686 main/binary-amd64/Packages
- 4e615f47cb18052d91c6ca63d66da604 6770 main/binary-amd64/Packages.gz
+ 268a35dfd2d2d867467ff1dc1eb3cf3e 23686 main/binary-amd64/Packages
+ 1e7ee21bac7a536b64abdb7499883ea2 6773 main/binary-amd64/Packages.gz
 SHA256:
- 189eaf7cce2a521581456f65046cb853bf0c3b8e0bfa394a520abb153259176b 23686 main/binary-amd64/Packages
- c315e97fd997c0101c28b08cb34531c5d558b20c0d3fae21ae2d7064fe886a96 6770 main/binary-amd64/Packages.gz
+ 43e7e33c9f43dd113b9715fc23048f6283e75e30e25cc5cc33ca42695137a8ca 23686 main/binary-amd64/Packages
+ d88d8994852929a64667c4ebf50fe87144e3491bc38186444d39e0766eef72a9 6773 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4A1oACgkQYZsIBm5H
-LRlPkAv/TyQhvMOeh4at3OoHOBVq4ZxrPFZ+SDu4gCihf3Nw1gT+qWyIiANwANJ9
-KgyNgm1h1K8lFUK5K1F6Zr1g+efEBeycyoFRQviFoitQ+ZBVnwcR2ZCjktx1veuK
-A3ofRfiRPVmwIrnsldGTJdrrHVGpiX7dxSsj5kfJead6z5MlUZJGkUZ/mcMgIUE1
-TZa5mlzVdYOsTQaajMj6CWs9qXLhm0UyYHd9UlfriINvOhgmNOESLDsStZtd47/8
-gnuBOqXfOW96SBk/5rjiEymwhD5AxM7X2QQNeC9gqcVRwQrSEhd2r7e4QaJJSFTK
-Jh4/hKrBVrZBOhS6DZDNMlKzJYX6z5KCsd7Q6cXWvuzPTPDpDSOfPmbjLGpm26ZG
-Eboz8scIYlrUaWcCggYfch7gfPesyq4dOIVT4nP7VFiZTdvm1p9bBbMx99qyKxCr
-jJ1nNabNG7hgF9wn4P1avfzWx2HCHcNVtT5JJQs19tBJzoHaxFYBpV+JBHcWJmmx
-TREwTXPh
-=vGLh
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4A6MACgkQYZsIBm5H
+LRl4Swv+L4vUxqERyZSi/L3kRr5MCZytydT8EKlYf02I7jxaYmEEvc08pmhfGaII
++63GKqgvwd8hjMEgHBZKZcLMG327Teuwp50xM0N808KaOxxHjj88xp/LRq+vHn5v
+gHWS3AZLFUscT6dr3uU/DowiA+THT+nEkqlrm6xDE2uq+TuSYFj5N/805oZYEnzs
+0HGFXEnYCFsmu64I/qaEi+AbYC25zIoNnZV6HofiIhZL9zjFM4YbsyDNn6R9BUub
+iAcbYNWrOix5hvXk+tAW11CeEzQB/QuAi7BCNRece1N1r7WD3VmuVbAJTrBiKo4q
+GNttyaCRHSePs5K+6yF25zdNnQrHQDslAhOZEmYknXeU3vbMtjTZHorkP7IE4c1j
+oSk4mE3BnPbtxk7YNqk6I2YSrOep4Tr2I98r0/8wJhLrIKzxm29h0Hv0NVXVPbX1
+oSCI6stNxOTSsolyRUbjVhjlznN2cwxLXTJHUEMiY+8jAbIPfZYB+7iCNRj76SSP
+f1IpBJ57
+=WivI
 -----END PGP SIGNATURE-----
