@@ -108,25 +108,30 @@ Priority: optional
 Description: kuchikopi green themed conky for debian. use start, stop, or persist + kuchikopi to use. Created by 0hex01.
 
 Package: logtalk
-Version: 2.0
+Version: 2.0-1
 Architecture: all
-Maintainer: Michael McClure <0hex01@users.noreply.github.com>
+Maintainer: Michael McClure <0hex01@primarymail.org>
+Installed-Size: 86
 Depends: python3
-Replaces: aa-explain
-Filename: dists/stable/main/binary-amd64/logtalk_2.0_all.deb
-Size: 22044
-MD5sum: dd1050198fa23672fd8ca1c9fefb3b87
-SHA1: 2717426305b05d9bb62be398e920aae711f4acd6
-SHA256: ce4e5831cc2ac97d837888559543ea84f5fe2e9170aeb94dd9ee4d6b4c012f9e
+Recommends: apparmor-utils
+Suggests: ollama
+Filename: dists/stable/main/binary-amd64/logtalk_2.0-1_all.deb
+Size: 24876
+MD5sum: 6c5825bca5f969cef143aefd48fa6064
+SHA1: 9fcaadcb27decc219a767e89e1bf5389053d7b2b
+SHA256: d0b6cfc0f1d2145bbfff74dfa1fc469d248509d455fb02f5b547bb228ef9be18
 Section: admin
 Priority: optional
+Homepage: https://github.com/0hex01/logtalk
 Description: translate log lines into plain English
- Reads log lines from files, stdin, journalctl,
- dmesg, or /var/log/audit/audit.log and explains each one in
- layman's terms — what program tried what, and whether AppArmor
- blocked it, plus a grouped summary. Optionally uses a local
- or remote LLM (--ai) for the translations. Installs an
- aa-explain symlink for backwards compatibility.
+ Logtalk reads log lines from files, standard input, the systemd
+ journal, dmesg, or the audit log, and explains each one in
+ layman's terms: which program acted, what it tried to do, and
+ what happened (including AppArmor/SELinux/seccomp denials).
+ .
+ Translations are produced by a built-in rule set; optionally a
+ local Ollama model or any OpenAI-compatible API (--ai) can
+ rewrite them into fuller explanations.
 
 Package: nvidia615
 Version: 1.0.0
