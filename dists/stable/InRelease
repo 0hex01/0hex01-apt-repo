@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Fri, 01 Jan 2027 19:44:02 +0000
+Date: Fri, 01 Jan 2027 19:47:17 +0000
 MD5Sum:
- 00eb958d8e79cd2bed79401a37e24a3b 23685 main/binary-amd64/Packages
- 23cb2c8ecdbb96fb87da41f828ae146b 6766 main/binary-amd64/Packages.gz
+ 68790346a5a8e45d464deb5d532461cc 23685 main/binary-amd64/Packages
+ 56ccd64bd5c12d59a832a38c9744eb80 6769 main/binary-amd64/Packages.gz
 SHA256:
- 2b868091e02983f1a3f33ba007ebf68e12faca0bd4453bd2dc212bb4d6707594 23685 main/binary-amd64/Packages
- a613685a4e158aaf9275df938b21f2a24cf874a046f58da686febeafc461ee0d 6766 main/binary-amd64/Packages.gz
+ 8e10b6f1690a5f388a09573d75dee54787d852008a34b317f2ba4f542498c752 23685 main/binary-amd64/Packages
+ 7526f5901a6511f5ec7d3379665629b700a2acfb183cab6971a04ce8c5fc5bcb 6769 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4AgIACgkQYZsIBm5H
-LRkptgv+PTO0Q2UPYOalZCq9fX0BO/loQlZZLxH1ZDCk5I5Vtefuhj15lr0MUVmK
-fS9g6bDIhPkIEHG0v92x5WvBs/XP5voxk/EQHgDKgGpHaGPT4gl6mpCweFnoC1Sp
-ytU1iIn7p2IO3luQ8qhmJS+d1I2OQKJHH7NgPod5gWlftPq3cEH8ACnU9Etwb6aP
-pdd64+AUEz9TG1tF4AX4VY1hL5jHNDmv8MuYkKjImKTs5L+4JDVwm1sFheJmnvhJ
-AEfQUcRCmLmvt1HmPPsB467COxRynGrZKuoGrYpBaAzV1I+T+5GveGxPfHSkdJ0k
-vZ1uSCwxvdX41hojAAU8qgA13IlxdB8RA/wCt/kAfMK4GxicQCRJL6UlNpvYwSIh
-7muUViE1KwS3dYESTq5S+gt1OP/Vq7zu5MlMCyweK+AhacaF/IPJ/YKYqWL+cgXd
-zDPnjbCQkMtjXP5ko53Vtzjp+XSeu28yh33rqF2xupXrBh3zf6ySCBppbOvHL5dP
-cH1W4rSP
-=WmGF
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4AsUACgkQYZsIBm5H
+LRkkywv/W6XWUp2g1QoeTRmFSHlgV/IpZWPKP5esfQq5nuDDmTAP3IavoXSlkrHG
+ZBg1pKyo3d3IHQ6Ifv7hbjgxJu9XEKuiaGQcXmwcqgZ/Mgv62AtlVOlASBw+0o6d
+MMXzZbzf/FlFvr3yjAPhRCV/c77UnxAODCxvUhO6iPlcFMrdxFeasAo5oobu05Q3
+/1aY3qPnAPQDN1QsUyGeOGcwt9F/VwxYaY5KwhoyLQUs58thnFnv/D3CMS7vrfwe
+7JMxWDqme0RAGDzBi5MGMBJ8QbvcFfYmesvgPvHDD2+RaZlYVb8dWN9iQv6Wwr00
+b82LcYWxRbMnt3MBiJBIb589eRxcjh66uCMavu431Ov6CCskcd9v2xR5vTGFcTWJ
+u0Jr3Q+onBBKxiDYtQX58Rg9imjD4Ijmf+3wnHkpalpQv+/w3q8rpUhSTQE6Efn7
+igdg43j5gkxkgBC60/A04fq7wIzWPxOaLD+Yx+iWESlDdK6m2e98ZtR4PrOgk/pb
+SztAB3+a
+=rio1
 -----END PGP SIGNATURE-----
