@@ -21,6 +21,24 @@ Description: Firewall. Created by 0hex01
   - Profile management
   - VPN-compatible
 
+Package: aa-explain
+Version: 1.0
+Architecture: all
+Maintainer: Michael McClure <0hex01@users.noreply.github.com>
+Depends: python3
+Filename: dists/stable/main/binary-amd64/aa-explain_1.0_all.deb
+Size: 5436
+MD5sum: 3830f3a589743ece2a008021b2bfa1d4
+SHA1: 0726f441f10602cc97136d282dda3bee509342de
+SHA256: 18484addab7c1779fdb43b3f47561c33d9e4fe71f2a493ba756588c82f675a06
+Section: admin
+Priority: optional
+Description: translate AppArmor log lines into plain English
+ Reads AppArmor audit/DENIED lines from files, stdin, journalctl,
+ dmesg, or /var/log/audit/audit.log and explains each one in
+ layman's terms — what program tried what, and whether AppArmor
+ blocked it, plus a grouped summary.
+
 Package: conky-fix-kodachi
 Version: 1.0.1
 Architecture: all
