@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Fri, 01 Jan 2027 20:10:09 +0000
+Date: Fri, 01 Jan 2027 20:13:13 +0000
 MD5Sum:
- d33925cdb24b72dc38ec30d283f34217 6772 main/binary-amd64/Packages.gz
- 71451b1a0018015a95514bfe052afd3c 23686 main/binary-amd64/Packages
+ 82167a11c1f0ff19591e39c8a365bb73 23686 main/binary-amd64/Packages
+ a1ae3aaa93c64b8ed33b217e6b6eeca7 6767 main/binary-amd64/Packages.gz
 SHA256:
- e0b121821ff4556dd3ecfeb83f9d6694b43df5c0f0e3530888eac90122712b10 6772 main/binary-amd64/Packages.gz
- b03798b3c60c3fa504cdfddf1ac028595eeccb4982814d225a16db92109b611f 23686 main/binary-amd64/Packages
+ dafefb3c98cbabae87fbffc41cf1183a553d5ae0394b620c6afa476cb8b8b454 23686 main/binary-amd64/Packages
+ d7c4da5f20ffe02bb52094968ee9a38b81ef2b945fc4397471854bdc9ae433c4 6767 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4CCEACgkQYZsIBm5H
-LRneTQv+IeqgyY0qkVHGkkk1SXr/oGvHXcW5wy8/XMhNneYqurmV+qy/FcFw54sg
-Uv8Ndj9HSRD4grbwREIT9938/57sreAZxxFarL5ifig8Np3H3HviTNnVAYY6rCXj
-hm+Ck1Lq1dD2Ekuz0gIhmoc6aMbdXoKbBe3UG6EiWuQlI7mpBcKEcVW6jW3KsD/4
-daT5cRsQ1+75SBWIrDBgiIOupUH6nmY7KtxxGGVLOGfNEDZ2Qrn0cGIHRaVTSgH/
-6B0lY/QqWOr9r1mXK+z0A1v/jiiEUGCU2eXNt+diov25YLaoinDSdSLNTXDjLbZQ
-sk5flFRYk+1bJn0DumQ6KDyu9UTxwcMuuAYtKV5mKFXo0HsN/Glz9dso5K/G/WW3
-xaox05Ygl5hpmmmHiPUG1CUo86Iw0I1IEXDEkstNaVcaiOrrHDgw2BG0Eg2IAfDw
-a9WooASycl7oYLjlqGuNQTbN/dbAwuvlSDf1UWrJFMWswARKLOSL2pvXOlouQIrY
-/2LRt+Gv
-=XS0z
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4CNkACgkQYZsIBm5H
+LRkRewwApoQ/xFi66C+FXHopzpI8Li/LqEZokH+v0bzAumVieO9tgCQiIlUkf7OD
+vwLM6iBn5TZcP9no6dyIdrehLsohKyyl7MXpYbCCBUV+u3/mCN1d1QwJWDFDDfpX
+Oa9P0G9FNEFoP8gjs1WxIvdImWE0i8rlE2ziQNRO4baxixS9J4wSk+MtGBLQCBY7
+Duxp29XV6NTMC9DT5iboWXziCpWQ+JR+OD3cyVPeOoBdQtrzW3eAID2usivfyOLe
+BNQkxIhKyuozgEenWU4n1KFEhhZmNfVvmH7NlaeH0iNUZFvYHfVXkoB0pGh9pKyF
+SU8nhT+1mEf5igtdfe/wUqbYOh7eGykFY/ot3vCNUtY7KIz+Ds6L0u4cmpCPbfVJ
+wKXoDebHqpomXVjMFOO19fyGVqa1M4Y8zjgurtuFsabSNpiw1NnJe6Xmiz2UrmOs
+Y7kd+GWhCcpLlXWlGN7Q8x8pt/1rnF8OUEGKmcCdhU8NEsmSxOPSS8f83X+dEbeR
+IqrpzFyF
+=21ts
 -----END PGP SIGNATURE-----
