@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Fri, 01 Jan 2027 19:04:38 +0000
+Date: Fri, 01 Jan 2027 19:06:18 +0000
 MD5Sum:
- 2ad077878c653aa820fd6451f0c52c23 6127 main/binary-amd64/Packages.gz
- 2d449ded9d5b2294f3d8fed8ab0f6084 20944 main/binary-amd64/Packages
+ 7bf5e50ea882e7998a02cb85d688315f 20944 main/binary-amd64/Packages
+ 3bf6065d6d6ff462599bebcca1103048 6126 main/binary-amd64/Packages.gz
 SHA256:
- 75df0f5f9babe6e4b13fc998ac9e9993218ddcba8c65736f14761d55ee6189c7 6127 main/binary-amd64/Packages.gz
- 2003ff3e0bc2f323b2809063ce75e1dfa16c0a7eb8baf23422ac0328a9e30a2b 20944 main/binary-amd64/Packages
+ 0b3f899db595ea0c6ff40fdae57dbffaed226501d641dfc900de446a9709bdda 20944 main/binary-amd64/Packages
+ 09309f26183b94416ad54fa7991c70d2134b298315514e239ef2c2f17a302dac 6126 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms3+MYACgkQYZsIBm5H
-LRlGvQwAgafCsWAUZ4TO1DejM15kTKNH5HrvyYGMox7P2WGX4M/LQ3Co4baSkGuw
-cpgoGq7EBOGic8C1aDiuxcNluSv0U2wrlFAPhgYsmbDMHkiMsJ3d6LS0imz8kZfE
-KtfqdGA77d5ENWjfs44W+Ja+BR6tyVOmar18cMwBzBXju70s9Ir0wGVCTKykKbk4
-q77ivG7B904RngvomMAzfS86XxVEGlLr8xn20SKfQd1DD0e8YhF0ZjsR30xULiiy
-YeVRz1E7L/M9mBRBTQsM5RC0GK9TRt5setJaWyrkDCeBchVtz8BtFvjWgjNR4aZt
-vns2mXDL/I+wX4oz6Y68yUgm64g2PV1FD7ugZyvxEkvrvPUCWuQL8V/1VfMS5fp4
-yDLIaVVWbXn+zICEoPlDTLZG+/VR6FABFNTLXAOGys+zOtazSFzxlKeFp8YNx6Br
-Kv1hkr3+ChRCO03A+OytKG0CvOP0T3xKvbI3nGu72iEsXrJnZvnmsd96f9r/Atbs
-Jyd5lcoX
-=5ACM
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms3+SoACgkQYZsIBm5H
+LRkE7gv/eo6RkEDa1f77AJf65oIDnJzR6IjBJe+8rWWUvhy2ZvKPAC/3kXgXNjwy
+6Q1T+Nrse26t144nJ2+v2FUKpTRpzYxOEHfxYhEkRN0oCewU62ks4CShEaEcPpFQ
+ehZSYSFamdc3vNB0VNeSBxpUto3NsLjIMNVxm272dKhxEOUSCLw6KPShpsp+3FRE
+o6cY39Y70uenOvByukdsHpnU79+DWS/H4mtKTSvXL8/ffRdDmzlnhJ8d+ISdZnwY
+Qwvn8XEM62eDTTpqFzAUjvoOBBCY3pQ0UYR2TglWBhNCC1oLGy49o5t7yVpwOylG
+s1gtKpIYb8ILCc1mPwTtkpav0haqTKiE6YFqStesmFkywTn31/4tMoyGJLjhPUsX
+TcQEiivKL5sJOu2v2EIaFDyosgHwxy0l+wyhEacVK/bX7OjawbzuxWu3lW8xEZ/M
+UXUY2cMyFeOqBbWk6Nw36of3mx1pczTlfEliGywJxVyMfJ2AMaSR/aaU2qyR0g/f
+choQ12aD
+=/FM4
 -----END PGP SIGNATURE-----
