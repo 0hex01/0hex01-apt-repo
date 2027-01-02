@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Sat, 02 Jan 2027 00:46:42 +0000
+Date: Sat, 02 Jan 2027 00:51:02 +0000
 MD5Sum:
- fa6eb0b29bf2d23ed7022b27fdfd0be9 26464 main/binary-amd64/Packages
- b53bd35c8bbb788d04dcae8bbcc21da1 7232 main/binary-amd64/Packages.gz
+ 7aac52b61124b84b29d61c5c4c2d54af 26464 main/binary-amd64/Packages
+ cc5cd61ea7c0f82e3f0c0efb4374a27c 7231 main/binary-amd64/Packages.gz
 SHA256:
- 34b4084e23652d468e765ac705a4a80796c13b088782310311b5d4101934cf3f 26464 main/binary-amd64/Packages
- da663a9ea19e684abd50513ace593a5d1149f3b0033a03d71e1170ee33a7e1ab 7232 main/binary-amd64/Packages.gz
+ 71d102ffad3cbc009f0bda32cd17d8845cabc04929057067b511cf7b30c9833e 26464 main/binary-amd64/Packages
+ ae49365eb312c0a8769e2cfd1d3b5cdba30a13f0c223e335375a4c699c6993b3 7231 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4SPIACgkQYZsIBm5H
-LRmYEQv+L6UsCtxArSV5ScGJdxzKEb0olToPwSEYa6FDgo4pc6Y4pifYKQEmykXk
-io4Gypb+pte7osiu8tu6uBI50gwIPAS7SUOHiA5gUlFPoLHm1kidVZCqZyNjCisE
-IHcsTKlH+XyZmMxkiURwJB3e9+3MlmdV7/EEG0xryrsp2Po/apDfTCGO60PFHitL
-EZDDUmcdz6dGzohYgzn27EqQ6dHFWqmRnnJVvVzdEwlGf6NYdqfbc7YaGF+Dxxer
-szfyO0oYzU2AsU88gG+OvfZ/AsW50jjdIjosPPMegm/p+pcvf5xnxtm4cNFf1l4F
-AXJmFrMuD8ir4hpbIAM6JC4TFppShG4tBrGJ4cQw6IvDHYRe/yNPrF8YIRBSbOJ5
-yzcAxZLfUCH/dAGwfgQLZxFXaz9UKfqq3iHoYpvUKUcTkNr6xGSiMh7x0ufmL19e
-n/9nw2MQ4ocIp4yQakEFZPwz23uPu807GEYdX9tbAqbKEZhPwQzZe5ytrAxWmiLU
-blztv9nm
-=AGDc
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4SfYACgkQYZsIBm5H
+LRmTawv/TPbpZ7OvMVYTOdb5nMnebtgNh3ZqIBFrpDC1y66w2S7k0MuVAl/NS+Sh
++opIFIyZLNZ0gBpGCvgNf/iKcLPogsqKA3VUh7p6+oi3p8bvs/dXUqqHdsEZQL+A
+iHdsmYuxiJB0RXkzfxCEPtycSCHjzqHNrZDwJ96leUagTOE9zBHsm2eJLWV7w2p5
+FBKbURNMHgIXR71/+Z2A0VdXfZT4bf7omMWEyEVPA8gBCHkv+mnLR9kxF+PQvHY6
+6VMaVLjQKt8bchYHbhGwhjSuwrUi2M7IgG+LgZJZl4e1cUTBMs6YDLQkJAsHelCJ
+gA3OUKlP/VlF65ZiSTb5f5AHhK2STmYIrhnSE8QeL/qD4G25Ea4kvcRs0bgc1V4M
+M+mRZc/TjhPxH5nTmTP0HrMNgXtTLIEDjTck++rzZEUi2f148mIF6v05WdN4az3F
+35pecPX6vsz8/Dsgp+1mOU2uU5/0kMT4Eq8YhTaoWvCH0OhIz09hoVPc+aHa1JgU
+iU7ni4x8
+=86Si
 -----END PGP SIGNATURE-----
