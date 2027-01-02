@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Sat, 02 Jan 2027 00:43:36 +0000
+Date: Sat, 02 Jan 2027 00:46:42 +0000
 MD5Sum:
- 97f2b5fc51736f6eb133ed0e62cda7b8 7126 main/binary-amd64/Packages.gz
- f426cb2eef228a46fc90ff5a9bb69ee6 25642 main/binary-amd64/Packages
+ fa6eb0b29bf2d23ed7022b27fdfd0be9 26464 main/binary-amd64/Packages
+ b53bd35c8bbb788d04dcae8bbcc21da1 7232 main/binary-amd64/Packages.gz
 SHA256:
- e77bdaae6a1b2656ac3252ed66c5ac880427a406a6173540fbd44ca32cabb87c 7126 main/binary-amd64/Packages.gz
- 9952348ca08712098fea5c039e81f42225635306be6728616b36a79fd60ed604 25642 main/binary-amd64/Packages
+ 34b4084e23652d468e765ac705a4a80796c13b088782310311b5d4101934cf3f 26464 main/binary-amd64/Packages
+ da663a9ea19e684abd50513ace593a5d1149f3b0033a03d71e1170ee33a7e1ab 7232 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4SDgACgkQYZsIBm5H
-LRkxrQv/Q8svebYvpEOSuhcASk5bCSrC+ECOoXZCBkcTtoMTV7TJfy6p231tMheX
-68X+vMFpSobMLviv78rt4tjbVmipw2JWnDFWRG+z3QZYy2330IAB8k/cDwKqJZNr
-Kttoo9HfRFG/l5Fnta81zFG7fWYJQVbKHK9YUi5CEjX3MU/R5InX1tD7N8zukQ4X
-QYhLvhPi86ekE4loXBfJbWWHEVN7jx889nXz6RSBqcNDj2Bz2jvPHtcgbm/Iyx8K
-LFm0YSpgwFAANKU0g8+jI90fLW/GEbFExjmVhaLSuDQHh1z1beypaJ4Q6LelLsRp
-8yCo6pJAcESvbTd7HCGSyZsXidyQKJMgZrcxOeXsNam6KDJBf/Ko2Ol98VL6Etxd
-iPvAsQ85umZTwGAxD7wWWny2nAucJbEURbN/ff5jYpzvm2b2ZulUdiA0BXv/iA86
-17Di/IKZ1ShFHnAbmfJP6vmIV4HPdIoAnnAZbNQx5R1MuJ1acXL/C5VeFBPK9H8D
-wgj21/ks
-=juQF
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4SPIACgkQYZsIBm5H
+LRmYEQv+L6UsCtxArSV5ScGJdxzKEb0olToPwSEYa6FDgo4pc6Y4pifYKQEmykXk
+io4Gypb+pte7osiu8tu6uBI50gwIPAS7SUOHiA5gUlFPoLHm1kidVZCqZyNjCisE
+IHcsTKlH+XyZmMxkiURwJB3e9+3MlmdV7/EEG0xryrsp2Po/apDfTCGO60PFHitL
+EZDDUmcdz6dGzohYgzn27EqQ6dHFWqmRnnJVvVzdEwlGf6NYdqfbc7YaGF+Dxxer
+szfyO0oYzU2AsU88gG+OvfZ/AsW50jjdIjosPPMegm/p+pcvf5xnxtm4cNFf1l4F
+AXJmFrMuD8ir4hpbIAM6JC4TFppShG4tBrGJ4cQw6IvDHYRe/yNPrF8YIRBSbOJ5
+yzcAxZLfUCH/dAGwfgQLZxFXaz9UKfqq3iHoYpvUKUcTkNr6xGSiMh7x0ufmL19e
+n/9nw2MQ4ocIp4yQakEFZPwz23uPu807GEYdX9tbAqbKEZhPwQzZe5ytrAxWmiLU
+blztv9nm
+=AGDc
 -----END PGP SIGNATURE-----

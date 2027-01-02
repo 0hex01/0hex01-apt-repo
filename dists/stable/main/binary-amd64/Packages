@@ -345,6 +345,21 @@ Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
+Package: terminal9
+Version: 3.9.43
+Architecture: amd64
+Maintainer: 0hex01
+Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
+Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
+Filename: dists/stable/main/binary-amd64/terminal9_3.9.43_amd64.deb
+Size: 3229272
+MD5sum: 9bd37d2c5aca150ffeb35746dd425478
+SHA1: 08a9a9ed70b522e216f15c437c8c9ec9483f994e
+SHA256: cfc705d352b138946008780829c1eb4d5fa4f425738626f9842b792397351e21
+Section: x11
+Priority: optional
+Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
+
 Package: terminal9-9assist-plugin
 Version: 1.0-1
 Architecture: amd64
@@ -352,10 +367,10 @@ Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.9.30)
 Suggests: ollama
 Filename: dists/stable/main/binary-amd64/terminal9-9assist-plugin_1.0-1_amd64.deb
-Size: 7688
-MD5sum: cfdf19a6a6e340094741e757edd63213
-SHA1: bb03dae17d47d735016469a72f42709cace71cb4
-SHA256: 64821e601fcd2b410be9c6f3c1098e42ad52045e334db55f51683ca9f74ca560
+Size: 7816
+MD5sum: f6039c98684fd1105ec3b2c147ebfd7f
+SHA1: 0565eeae23780ccaaa04246e1a2d8947fc28f700
+SHA256: 2c2b341d2118589f4288be6fa96e8e480431f04ec54a49bf09c8f06a94cd6bd1
 Section: misc
 Priority: optional
 Description: Ollama chat assistant + AI scan triage for Terminal9 (terminal9 plugin system) Created by 0hex01.
