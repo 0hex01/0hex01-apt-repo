@@ -368,9 +368,9 @@ Depends: terminal9 (>= 3.9.30)
 Suggests: ollama
 Filename: dists/stable/main/binary-amd64/terminal9-9assist-plugin_1.0-1_amd64.deb
 Size: 8876
-MD5sum: 30fb546bf9543ceaeec74c648a1c8b26
-SHA1: ba6984afff30b06766136f3aef25b9ab7e725df6
-SHA256: b11e632724ea41cdd8f4a36575da53db2e0a06ed0dd84058edcfbe452334d749
+MD5sum: daae0cc83a0bff553555eceb59356683
+SHA1: c82dda4d5c9f67d98d43a017a7d79aa387c6f7df
+SHA256: 020e0ab8a0b797e28b3508dc345b048b7f8d144692715080a55024e8c2b66b43
 Section: misc
 Priority: optional
 Description: Ollama chat assistant + AI scan triage for Terminal9 (terminal9 plugin system) Created by 0hex01.
