@@ -330,6 +330,36 @@ Section: x11
 Priority: optional
 Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
 
+Package: terminal9
+Version: 3.9.42
+Architecture: amd64
+Maintainer: 0hex01
+Depends: libvte-2.91-0, libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, libgnutls30t64 | libgnutls30, python3, python3-cryptography, python3-gi, gir1.2-gtk-3.0, gir1.2-wnck-3.0, nftables, iproute2, bubblewrap (>= 0.12), qemu-system-x86, qemu-utils, ca-certificates, sudo, libcap2-bin, systemd
+Suggests: fakeroot, e2fsprogs, 7zip, qemu-system-gui, passt, genisoimage, python3-netfilterqueue
+Filename: dists/stable/main/binary-amd64/terminal9_3.9.42_amd64.deb
+Size: 3227932
+MD5sum: 460007f7895ef0490355598e0078bbfb
+SHA1: f1c2a4369cc254b6b71d1a5cddea9ea50c8647c9
+SHA256: 1344d49c1f735ccdcdb26b60504b81c3e5678b4398a5d6ee9904acdcd6b8dd2c
+Section: x11
+Priority: optional
+Description: Terminal emulator with word wrap written in C++. Created by 0hex01.
+
+Package: terminal9-9assist-plugin
+Version: 1.0-1
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.9.30)
+Suggests: ollama
+Filename: dists/stable/main/binary-amd64/terminal9-9assist-plugin_1.0-1_amd64.deb
+Size: 6728
+MD5sum: b42bc826a92190c58bf531512593a7c2
+SHA1: 22f49eaf2843533225b5c2b62153d1633d7bafa6
+SHA256: c765629b360bb13beec3cc81f124106d3c3fc1ac12a05751d67d7d81c1575fa7
+Section: misc
+Priority: optional
+Description: Ollama chat assistant + AI scan triage for Terminal9 (terminal9 plugin system) Created by 0hex01.
+
 Package: terminal9-9container-plugin
 Version: 1.16-1
 Architecture: amd64
@@ -420,6 +450,25 @@ Size: 314748
 MD5sum: 2a2e7bb09110f0fc4c32cdd528d5e128
 SHA1: 1aced734bee4c177c6354e6fecaa9ad308d567c9
 SHA256: 88c71d58ab8e6564b9cbf6c1b5b3e627d49f1e9fe5671bbb71f94da0ad2707e3
+Section: misc
+Priority: optional
+Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
+
+Package: terminal9-9lab-plugin
+Version: 1.7.15-1
+Architecture: amd64
+Maintainer: 0hex01 <0hex01@primarymail.org>
+Depends: terminal9 (>= 3.9.30)
+Recommends: strace, clamav
+Suggests: luac
+Conflicts: terminal9-script-tester-plugin
+Replaces: terminal9-script-tester-plugin
+Provides: terminal9-script-tester-plugin
+Filename: dists/stable/main/binary-amd64/terminal9-9lab-plugin_1.7.15-1_amd64.deb
+Size: 314936
+MD5sum: be6576d87aab18c1039ee2733e3a811b
+SHA1: 91907f878c6d499a2f6493bee67bb78c82d0e4b8
+SHA256: c9576c495b15e38ab4d9b5c7ff7a278825488ee6b2642fd1e42e6c50b1e4ca11
 Section: misc
 Priority: optional
 Description: 9Lab script sandbox/tester plugin for Terminal9 (terminal9 plugin system) Created by 0hex01.
