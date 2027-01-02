@@ -8,24 +8,24 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Personal apt repository
-Date: Sat, 02 Jan 2027 00:38:19 +0000
+Date: Sat, 02 Jan 2027 00:41:44 +0000
 MD5Sum:
- 6f5df2b41230405bd9ac0dfb9a92033c 7123 main/binary-amd64/Packages.gz
- ccdcd6cb195ff219e38202a422d5711d 25642 main/binary-amd64/Packages
+ 0ea2d02272143f8d4b6fbb84733330be 25642 main/binary-amd64/Packages
+ 8c46deb954ec2aa8d2975c915a7fca63 7124 main/binary-amd64/Packages.gz
 SHA256:
- 1d2b3c1af5c829f01ce9a60f66171389d66bd889146dba8094417ec8045c5615 7123 main/binary-amd64/Packages.gz
- f8077e3fc328a08f01e74cad0f732393b0bfc67679fb1d80371db5e3dbdcc6de 25642 main/binary-amd64/Packages
+ cd0f8bc7e8ea86f38d7f44a6969517cde47d10f661a33bd64d806c38ba29bb4f 25642 main/binary-amd64/Packages
+ b1519235102a71a2495c8e2f1bd78aaa6115dca830352bcdf9607521e402ca1c 7124 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4RvsACgkQYZsIBm5H
-LRlN3wwAq89lT+FHfaZgztNeBY2nPyz8C3FEffA9z41Uop/Zn5Lok+flRLof11sU
-5dq9uKbEwbB0QBJ5JuJJJq5HcQ1Y55vuCo49Orn69/iu5h5fhEHbJi7naGa/uDM8
-G73AKyTiN/ldYc5FKl9Jot3ssUNqVpn0AifX0I51I2yOH1+0uBswQqque9HF2YtS
-FZJCidjpIUj4QSQeFav4cY89d7WxEDHn/XWx2ueNub6aUrg6QbiKtCbd3K31yelb
-jSF7FV5qYKqHwNaV9BSyaci4yhCgKb2Ubt6mKwJiIcaabj+xBU8/MUdEbJyqTLbN
-FnR6x2iu15BXjoGmuyn/wTbJbEkguFjOQtqz8nnMOmbInVjLiRvN3W3CcaNSRPjS
-KKdlYFvNxrr6qbOfwV1PlBHgHkSD2jFkyQ9NShVsdLAO2yP5mg6B63M5KovVZFKO
-GbdcYqsbBugbrdb3ETBZjHDsin86Bs2e9WmnUISnO0rveh7JYO26bLBzHxz9V7u9
-G711JCNv
-=aAya
+iQGzBAEBCgAdFiEE9o8CCoF9bx9KHR7yYZsIBm5HLRkFAms4R8kACgkQYZsIBm5H
+LRnlbAv7B+s/JaEaPxf0tDV/imYuDxGJALxZGBL9ehJKS3pVYg8blO9A1Lb8r++5
+roLRtj5a5YIb230kKNwh3pPJ1gtLj2bc4umNdbf5iWi/BZRReLVp5HohH12IztDL
+d1msmdiY4eVRqZWSmFEOtbXd3fxH9R/Zy+LNWZmkZinN5Dzoczhp6NHMFAtbyqs+
+wh4kYBXCUA/Pt36snlKFAt2gKYGUq0+4/J2hekT13pmNeZWZzs9zC9SSGYB9BFo+
+Ed55GbnguCALjzxnmIk3EQobPYG7ISUWTA+jrvhuEEMJ9wnLENGiC4CRQEg42QBk
+3yHDvXqebnj8DYNG55dvdC42h0SxQ2zO/hcaRAF1oOd5KbBbdrwVKM0AHq726uTj
+Cay35ubXLrrCfZi+0SpybZUBYrSZkEaT6HGfDzbJcCgZNQhxsrn6NEyfvEzv5a3n
+DxZj2mm+GEz+KUnqwCh3otfinu5CI8E7iXwHWrjQoNutSUfBLJnr5VfUyfEBoW86
+CiLIXLy+
+=9kHh
 -----END PGP SIGNATURE-----
