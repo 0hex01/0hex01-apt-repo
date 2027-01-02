@@ -352,10 +352,10 @@ Maintainer: 0hex01 <0hex01@primarymail.org>
 Depends: terminal9 (>= 3.9.30)
 Suggests: ollama
 Filename: dists/stable/main/binary-amd64/terminal9-9assist-plugin_1.0-1_amd64.deb
-Size: 6876
-MD5sum: 4518442e87075338daff3b9068373a1c
-SHA1: 734529232c3961f696211d652709057e4dd7b14d
-SHA256: 991f27877e3a630dd2df5fd20cb85aad3a9e88fa03ad039efab7c8ce8465b959
+Size: 7412
+MD5sum: 516624a88f128a3160d5133f5d9cd5dc
+SHA1: 7dc639329bc2f42ad274636ab1f1226df40afc4e
+SHA256: 95644825e99ebb60d3859b1ce1d1c53b9049809e1b280713852419625bcdca0e
 Section: misc
 Priority: optional
 Description: Ollama chat assistant + AI scan triage for Terminal9 (terminal9 plugin system) Created by 0hex01.
